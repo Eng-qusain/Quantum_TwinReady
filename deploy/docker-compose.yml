@@ -1,0 +1,21 @@
+# NOT BUILT OR RUN in the environment where this project was developed. Copy .env.example to .env and set the passwords first.
+# From the project root:  docker compose -f deploy/docker-compose.yml up --build
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: twinready
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      POSTGRES_DB: twinready
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U twinready"], interval: 5s, retries: 10}
+  app:
+    build: {context: .., dockerfile: deploy/Dockerfile}
+    depends_on: {db: {condition: service_healthy}}
+    environment:
+      TWINREADY_DATABASE_URL: postgresql+psycopg2://twinready:${POSTGRES_PASSWORD}@db:5432/twinready
+      TWINREADY_AUTH: "1"
+      TWINREADY_ADMIN_PASSWORD: ${TWINREADY_ADMIN_PASSWORD:?set TWINREADY_ADMIN_PASSWORD}
+    volumes: ["twindata:/app/data"]
+    ports: ["8501:8501"]
+volumes: {pgdata: {}, twindata: {}}

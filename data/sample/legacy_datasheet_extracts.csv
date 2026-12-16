@@ -1,0 +1,10 @@
+SOURCE,DOC_NO,REV,TAG_NO,DESCRIPTION,EQUIP_TYPE,DES_PRESS,P_UNIT,DES_TEMP,T_UNIT
+Equipment Datasheet,DEMO-DS-K-501,A,K-501,Gas Compressor (Production),Compressor,10.0,bar,120.0,degC
+Equipment Datasheet,DEMO-DS-G-501,A,G-501,Diesel Generator (Utilities),Generator,20.0,bar,80.0,degC
+Equipment Datasheet,DEMO-DS-G-502,A,G-502,Diesel Generator (Separation),Generator,25.0,bar,120.0,degC
+Equipment Datasheet,DEMO-DS-M-501,A,M-501,Electric Motor (Production),Motor,25.0,psi,120.0,degC
+Equipment Datasheet,DEMO-DS-M-502,A,M-502,Electric Motor (Utilities),Motor,10.0,bar,100.0,degC
+Equipment Datasheet,DEMO-DS-E-502,A,E-502,Shell and Tube Exchanger (Gathering),Pump,100.0,bar,150.0,degC
+Equipment Datasheet,DEMO-DS-G-503,A,G-503,Diesel Generator (Separation),Generator,63.0,bar,150.0,degC
+Equipment Datasheet,DEMO-DS-K-503,A,K-503,Gas Compressor (Production),Compressor,16.0,bar,100.0,degC
+Equipment Datasheet,DEMO-DS-P-909,A,P-909,Datasheet TAG not in the register,Pump,10.0,bar,80.0,degC

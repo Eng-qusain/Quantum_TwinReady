@@ -1,0 +1,46 @@
+valve_tag,valve_type,nominal_diameter_in,pressure_class,pressure_rating,pressure_unit,material,manufacturer,service,associated_line_tag,pid_reference,datasheet_reference,operating_status,field,facility,area,data_label
+CV-101,Control,4.0,300,50.0,bar,Stainless Steel,Fictional Mfg C,Crude Oil,L-101,DEMO-WAH-PID-001,DEMO-DS-CV-101,Closed,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+V-101,Ball,10.0,150,20.0,bar,Carbon Steel,Fictional Mfg C,Multiphase,L-155,DEMO-SAM-PID-006,DEMO-DS-V-101,Locked Open,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+PSV-101,Safety / Relief,6.0,900,150.0,bar,Stainless Steel,Fictional Mfg B,Crude Oil,L-134,DEMO-JAL-PID-011,DEMO-DS-PSV-101,Locked Open,Jalo Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+V-102,Globe,10.0,600,100.0,bar,Alloy Steel,Fictional Mfg E,Multiphase,L-137,DEMO-FAR-PID-016,DEMO-DS-V-102,Open,Faregh Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+V-103,Butterfly,8.0,900,150.0,bar,Carbon Steel,Fictional Mfg A,Produced Water,L-145,DEMO-ESD-PID-021,DEMO-DS-V-103,Closed,Es Sider Terminal,Export Terminal,Export,FICTIONAL SAMPLE DATA
+PRV-101,Ball,4.0,600,100.0,bar,Stainless Steel,Fictional Mfg A,Crude Oil,L-128,DEMO-WAH-PID-002,DEMO-DS-V-104,Locked Open,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+V-105,Ball,6.0,300,50.0,bar,Alloy Steel,Fictional Mfg B,Gas,L-106,DEMO-SAM-PID-007,DEMO-DS-V-105,Locked Open,Samah Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+V-106,Gate,2.0,900,150.0,bar,Stainless Steel,Fictional Mfg A,Gas,L-135,DEMO-JAL-PID-012,DEMO-DS-V-106,Locked Open,Jalo Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+PRV-101,Pressure-reducing,2.0,600,100.0,bar,Stainless Steel,Fictional Mfg A,Gas,L-119,DEMO-DAH-PID-017,DEMO-DS-PRV-101,Locked Open,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+CV-102,Control,6.0,150,20.0,bar,Carbon Steel,Fictional Mfg B,Multiphase,L-147,DEMO-ESD-PID-022,,Open,Es Sider Terminal,Export Terminal,Metering,FICTIONAL SAMPLE DATA
+PRV-102,Pressure-reducing,10.0,600,100.0,bar,Stainless Steel,Fictional Mfg B,Gas,L-103,DEMO-WAH-PID-003,DEMO-DS-PRV-102,Open,Waha Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+V-107,Globe,12.0,300,50.0,bar,Stainless Steel,Fictional Mfg C,Produced Water,L-108,DEMO-SAM-PID-008,DEMO-DS-V-107,Open,Samah Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+V-108,Ball,3.0,600,100.0,bar,Carbon Steel,Fictional Mfg E,Produced Water,L-114,DEMO-FAR-PID-013,DEMO-DS-V-108,Closed,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PSV-102,Safety / Relief,12.0,900,150.0,bar,Alloy Steel,Fictional Mfg E,Multiphase,L-142,DEMO-DAH-PID-018,DEMO-DS-PSV-102,Throttled,Dahra Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+V-109,Ball,2.0,900,150.0,bar,Stainless Steel,Fictional Mfg D,Gas,L-145,DEMO-ESD-PID-023,DEMO-DS-V-109,Open,Es Sider Terminal,Tank Farm,Storage,FICTIONAL SAMPLE DATA
+CV-103,Control,4.0,150,20.0,bar,Stainless Steel,Fictional Mfg D,Crude Oil,L-101,DEMO-WAH-PID-004,DEMO-DS-CV-103,Throttled,Waha Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+V-110,Check,10.0,150,20.0,bar,Carbon Steel,Fictional Mfg E,Multiphase,L-136,DEMO-JAL-PID-009,DEMO-DS-V-110,Open,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PSV-103,Safety / Relief,4.0,300,-1.0,bar,Alloy Steel,Fictional Mfg D,Produced Water,L-113,DEMO-FAR-PID-014,DEMO-DS-PSV-103,Locked Open,Faregh Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+V-111,Globe,10.0,600,100.0,bar,Carbon Steel,Fictional Mfg E,Produced Water,L-117,DEMO-DAH-PID-019,DEMO-DS-V-111,Closed,Dahra Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+PSV-104,Safety / Relief,8.0,900,150.0,bar,Alloy Steel,Fictional Mfg E,Produced Water,L-146,DEMO-ESD-PID-024,DEMO-DS-PSV-104,Throttled,Es Sider Terminal,Tank Farm,Pumping,FICTIONAL SAMPLE DATA
+V-112,Check,6.0,900,150.0,bar,Stainless Steel,Fictional Mfg E,Crude Oil,L-155,DEMO-SAM-PID-005,DEMO-DS-V-112,Throttled,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+V-113,Globe,2.0,600,100.0,bar,Alloy Steel,Fictional Mfg D,Gas,L-133,DEMO-JAL-PID-010,DEMO-DS-V-113,Closed,Jalo Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+CV-104,Control,8.0,150,20.0,bar,Alloy Steel,Fictional Mfg B,Gas,L-137,DEMO-FAR-PID-015,DEMO-DS-CV-104,Locked Open,Faregh Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+V-114,Ball,4.0,150,20.0,bar,Alloy Steel,Fictional Mfg D,Gas,L-119,DEMO-DAH-PID-020,DEMO-DS-V-114,Open,Dahra Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+PRV-103,Pressure-reducing,2.0,600,100.0,bar,Stainless Steel,Fictional Mfg C,Produced Water,L-104,DEMO-WAH-PID-001,DEMO-DS-PRV-103,Throttled,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PSV-105,Safety / Relief,3.0,300,50.0,bar,Carbon Steel,Fictional Mfg B,Crude Oil,L-129,DEMO-SAM-PID-006,DEMO-DS-PSV-105,Open,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+V-115,Gate,12.0,600,100.0,bar,Alloy Steel,Fictional Mfg B,Multiphase,L-111,DEMO-JAL-PID-011,DEMO-DS-V-115,Closed,Jalo Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+V-116,Ball,10.0,300,50.0,bar,Stainless Steel,Fictional Mfg A,Multiphase,L-138,DEMO-FAR-PID-016,DEMO-DS-V-116,Closed,Faregh Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+PSV-106,Safety / Relief,12.0,600,100.0,bar,Alloy Steel,Fictional Mfg D,Produced Water,L-124,DEMO-ESD-PID-021,DEMO-DS-PSV-106,Throttled,Es Sider Terminal,Export Terminal,Export,FICTIONAL SAMPLE DATA
+PSV-107,Safety / Relief,4.0,300,50.0,bar,Alloy Steel,Fictional Mfg E,Multiphase,L-128,DEMO-WAH-PID-002,DEMO-DS-PSV-107,Throttled,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+PRV-104,Pressure-reducing,3.0,900,150.0,bar,Carbon Steel,Fictional Mfg E,Produced Water,L-129,DEMO-SAM-PID-007,DEMO-DS-PRV-104,Open,Samah Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+PSV-108,Safety / Relief,8.0,600,100.0,bar,Carbon Steel,Fictional Mfg E,Crude Oil,L-133,DEMO-JAL-PID-012,DEMO-DS-PSV-108,Open,Jalo Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+V-117,Ball,6.0,600,100.0,bar,Alloy Steel,Fictional Mfg B,Multiphase,L-118,DEMO-DAH-PID-017,DEMO-DS-V-117,Closed,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PSV-109,Safety / Relief,2.0,600,100.0,bar,Stainless Steel,Fictional Mfg A,Multiphase,L-146,DEMO-ESD-PID-022,DEMO-DS-PSV-109,Closed,Es Sider Terminal,Export Terminal,Metering,FICTIONAL SAMPLE DATA
+PRV-105,Pressure-reducing,4.0,150,20.0,bar,Carbon Steel,Fictional Mfg A,Gas,L-102,DEMO-WAH-PID-003,,Throttled,Waha Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+V-118,Ball,2.0,300,50.0,bar,Stainless Steel,Fictional Mfg D,Produced Water,L-132,DEMO-SAM-PID-008,DEMO-DS-V-118,Locked Open,Samah Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+V-119,Gate,2.0,150,20.0,bar,Stainless Steel,Fictional Mfg B,Produced Water,L-139,DEMO-FAR-PID-013,DEMO-DS-V-119,Open,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+V-120,Check,4.0,300,50.0,bar,Carbon Steel,Fictional Mfg A,Produced Water,L-143,DEMO-DAH-PID-018,DEMO-DS-V-120,Locked Open,Dahra Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+V-121,Globe,12.0,150,20.0,bar,Stainless Steel,Fictional Mfg E,Crude Oil,L-124,DEMO-ESD-PID-023,DEMO-DS-V-121,Closed,Es Sider Terminal,Tank Farm,Storage,FICTIONAL SAMPLE DATA
+V-122,Check,2.0,900,150.0,bar,Alloy Steel,Fictional Mfg C,Produced Water,L-150,DEMO-WAH-PID-004,,Locked Open,Waha Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+V-123,Ball,8.0,150,20.0,bar,Stainless Steel,Fictional Mfg A,Crude Oil,L-135,DEMO-JAL-PID-009,DEMO-DS-V-123,Locked Open,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+V-124,Gate,4.0,900,150.0,bar,Stainless Steel,Fictional Mfg A,Gas,L-114,DEMO-FAR-PID-014,DEMO-DS-V-124,Throttled,Faregh Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+V-125,Butterfly,12.0,150,20.0,bar,Alloy Steel,Fictional Mfg C,Produced Water,L-117,DEMO-DAH-PID-019,DEMO-DS-V-125,Throttled,Dahra Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+CV-105,Control,12.0,300,50.0,bar,Alloy Steel,Fictional Mfg D,Multiphase,L-123,DEMO-ESD-PID-024,DEMO-DS-CV-105,Closed,Es Sider Terminal,Tank Farm,Pumping,FICTIONAL SAMPLE DATA
+V-126,Globe,2.0,900,150.0,bar,Stainless Steel,Fictional Mfg B,Crude Oil,L-108,DEMO-SAM-PID-005,DEMO-DS-V-126,Open,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA

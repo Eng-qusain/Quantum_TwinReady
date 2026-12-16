@@ -1,0 +1,234 @@
+source_type,document_number,document_revision,tag,field,facility,area,description,item_class,item_type,pid_reference,design_pressure,operating_pressure,pressure_unit,design_temperature,operating_temperature,temperature_unit,nominal_diameter_in,pipe_material,fluid_service,from_item,to_item,data_label
+Equipment Datasheet,DEMO-DS-K-101,A,K-101,Waha Field,Production Station,Production,Gas Compressor (Production),Equipment,Compressor,DEMO-WAH-PID-001,10.0,6.9,bar,120.0,80.5,degC,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-G-101,1,G-101,Waha Field,Production Station,Utilities,Diesel Generator (Utilities),Equipment,Generator,DEMO-WAH-PID-002,10.0,6.0,bar,80.0,32.8,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-002,1,G-101,Waha Field,Production Station,Utilities,Diesel Generator (Utilities),Equipment,Generator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-VS-101,B,VS-101,Waha Field,Gathering Station,Gathering,Pressure Vessel (Gathering),Equipment,Pressure Vessel,DEMO-WAH-PID-003,60.0,29.0,bar,100.0,40.3,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-003,2,VS-101,Waha Field,Gathering Station,Gathering,Pressure Vessel (Gathering),Equipment,Pressure Vessel,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-G-102,B,G-102,Waha Field,Gathering Station,Separation,Diesel Generator (Separation),Equipment,Generator,DEMO-WAH-PID-004,25.0,13.4,bar,120.0,52.5,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-004,2,G-102,Waha Field,Gathering Station,Separation,Diesel Generator (Separation),Equipment,Generator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-M-101,2,M-101,Samah Field,Production Station,Production,Electric Motor (Production),Equipment,Motor,DEMO-SAM-PID-005,25.0,15.4,bar,120.0,94.7,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-005,A,M-101,Samah Field,Production Station,Production,Electric Motor (Production),Equipment,Motor,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-K-102,A,K-102,Samah Field,Production Station,Utilities,Gas Compressor (Utilities),Equipment,Compressor,DEMO-SAM-PID-006,63.0,39.7,bar,120.0,81.8,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-006,0,K-102,Samah Field,Production Station,Utilities,Gas Compressor (Utilities),Equipment,Compressor,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-E-101,B,E-101,Samah Field,Gathering Station,Gathering,Shell and Tube Exchanger (Gathering),Equipment,Heat Exchanger,DEMO-SAM-PID-007,25.0,13.8,bar,80.0,46.5,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-007,B,E-101,Samah Field,Gathering Station,Gathering,Shell and Tube Exchanger (Gathering),Equipment,Heat Exchanger,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-SEP-101,1,SEP-101,Samah Field,Gathering Station,Separation,Production Separator (Separation),Equipment,Separator,DEMO-SAM-PID-008,25.0,17.0,bar,120.0,80.8,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-008,2,SEP-101,Samah Field,Gathering Station,Separation,Production Separator (Separation),Equipment,Separator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-SEP-102,B,SEP-102,Jalo Field,Production Station,Production,Production Separator (Production),Equipment,Separator,DEMO-JAL-PID-009,63.0,32.0,bar,100.0,77.0,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-009,A,SEP-102,Jalo Field,Production Station,Production,Production Separator (Production),Equipment,Separator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-M-102,0,M-102,Jalo Field,Production Station,Utilities,Electric Motor (Utilities),Equipment,Motor,DEMO-JAL-PID-010,15.0,5.6,bar,100.0,42.6,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-010,B,M-102,Jalo Field,Production Station,Utilities,Electric Motor (Utilities),Equipment,Motor,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-E-102,0,E-102,Jalo Field,Gathering Station,Gathering,Shell and Tube Exchanger (Gathering),Equipment,Pump,DEMO-JAL-PID-011,100.0,45.7,bar,150.0,68.4,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-011,1,E-102,Jalo Field,Gathering Station,Gathering,Shell and Tube Exchanger (Gathering),Equipment,Heat Exchanger,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-G-103,B,G-103,Jalo Field,Gathering Station,Separation,Diesel Generator (Separation),Equipment,Generator,DEMO-JAL-PID-012,63.0,38.0,bar,150.0,65.5,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-012,2,G-103,Jalo Field,Gathering Station,Separation,Diesel Generator (Separation),Equipment,Generator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-K-103,0,K-103,Faregh Field,Production Station,Production,Gas Compressor (Production),Equipment,Compressor,DEMO-FAR-PID-013,16.0,8.9,bar,100.0,63.8,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-FAR-PID-013,2,K-103,Faregh Field,Production Station,Production,Gas Compressor (Production),Equipment,Compressor,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-VS-102,0,VS-102,Faregh Field,Production Station,Utilities,Pressure Vessel (Utilities),Equipment,Pressure Vessel,DEMO-FAR-PID-014,25.0,17.5,bar,80.0,56.6,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-FAR-PID-014,1,VS-102,Faregh Field,Production Station,Utilities,Pressure Vessel (Utilities),Equipment,Pressure Vessel,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-K-104,1,K-104,Faregh Field,Gathering Station,Gathering,Gas Compressor (Gathering),Equipment,Compressor,DEMO-FAR-PID-015,25.0,19.5,bar,150.0,112.6,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-FAR-PID-015,0,K-104,Faregh Field,Gathering Station,Gathering,Gas Compressor (Gathering),Equipment,Compressor,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-VS-103,0,VS-103,Faregh Field,Gathering Station,Separation,Pressure Vessel (Separation),Equipment,Pressure Vessel,DEMO-FAR-PID-016,16.0,9.6,bar,80.0,38.4,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-FAR-PID-016,2,VS-103,Faregh Field,Gathering Station,Separation,Pressure Vessel (Separation),Equipment,Pressure Vessel,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-SEP-103,A,SEP-103,Dahra Field,Production Station,Production,Production Separator (Production),Equipment,Separator,DEMO-DAH-PID-017,63.0,25.7,bar,80.0,61.7,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DAH-PID-017,A,SEP-103,Dahra Field,Production Station,Production,Production Separator (Production),Equipment,Separator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-E-103,0,E-103,Dahra Field,Production Station,Utilities,Shell and Tube Exchanger (Utilities),Equipment,Heat Exchanger,DEMO-DAH-PID-018,10.0,6.9,bar,100.0,72.6,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DAH-PID-018,A,E-103,Dahra Field,Production Station,Utilities,Shell and Tube Exchanger (Utilities),Equipment,Heat Exchanger,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-SEP-104,A,SEP-104,Dahra Field,Gathering Station,Gathering,Production Separator (Gathering),Equipment,Separator,DEMO-DAH-PID-019,100.0,61.1,bar,150.0,96.4,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DAH-PID-019,0,SEP-104,Dahra Field,Gathering Station,Gathering,Production Separator (Gathering),Equipment,Separator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-VS-104,A,VS-104,Dahra Field,Gathering Station,Separation,Pressure Vessel (Separation),Equipment,Pressure Vessel,DEMO-DAH-PID-020,100.0,66.0,bar,100.0,57.5,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DAH-PID-020,1,VS-104,Dahra Field,Gathering Station,Separation,Pressure Vessel (Separation),Equipment,Pressure Vessel,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-K-105,0,K-105,Es Sider Terminal,Export Terminal,Export,Gas Compressor (Export),Equipment,Compressor,DEMO-ESD-PID-021,16.0,10.2,psi,100.0,49.2,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-ESD-PID-021,2,K-105,Es Sider Terminal,Export Terminal,Export,Gas Compressor (Export),Equipment,Compressor,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-P-101,B,P-101,Es Sider Terminal,Export Terminal,Metering,Transfer Pump (Metering),Equipment,Pump,DEMO-ESD-PID-022,10.0,7.4,psi,80.0,34.3,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-ESD-PID-022,A,P-101,Es Sider Terminal,Export Terminal,Metering,Transfer Pump (Metering),Equipment,Pump,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-TK-101,0,TK-101,Es Sider Terminal,Tank Farm,Storage,Storage Tank (Storage),Equipment,Tank,DEMO-ESD-PID-023,150.0,68.9,bar,150.0,112.9,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-ESD-PID-023,2,TK-101,Es Sider Terminal,Tank Farm,Storage,Storage Tank (Storage),Equipment,Tank,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-E-104,2,E-104,Es Sider Terminal,Tank Farm,Pumping,Shell and Tube Exchanger (Pumping),Equipment,Pump,DEMO-ESD-PID-024,40.0,26.5,bar,150.0,81.3,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-ESD-PID-024,B,E-104,Es Sider Terminal,Tank Farm,Pumping,Shell and Tube Exchanger (Pumping),Equipment,Heat Exchanger,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-F-101,A,F-101,Waha Field,Production Station,Production,Cartridge Filter (Production),Equipment,Filter,DEMO-WAH-PID-001,100.0,69.1,bar,80.0,57.6,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-001,2,F-101,Waha Field,Production Station,Production,Cartridge Filter (Production),Equipment,Filter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-E-105,B,E-105,Waha Field,Production Station,Utilities,Shell and Tube Exchanger (Utilities),Equipment,Heat Exchanger,DEMO-WAH-PID-002,16.0,9.1,bar,100.0,51.1,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-002,1,E-105,Waha Field,Production Station,Utilities,Shell and Tube Exchanger (Utilities),Equipment,Heat Exchanger,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-K-106,1,K-106,Waha Field,Gathering Station,Gathering,Gas Compressor (Gathering),Equipment,Compressor,DEMO-WAH-PID-003,40.0,29.4,bar,80.0,63.0,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-003,2,K-106,Waha Field,Gathering Station,Gathering,Gas Compressor (Gathering),Equipment,Compressor,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-SEP-105,1,SEP-105,Waha Field,Gathering Station,Separation,Production Separator (Separation),Equipment,Separator,DEMO-WAH-PID-004,40.0,30.4,bar,150.0,69.9,degC,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-G-104,B,G-104,Samah Field,Production Station,Production,Diesel Generator (Production),Equipment,Generator,DEMO-SAM-PID-005,37.5,19.6,bar,150.0,119.7,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-005,A,G-104,Samah Field,Production Station,Production,Diesel Generator (Production),Equipment,Generator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-SEP-106,X,SEP-106,Samah Field,Production Station,Utilities,Production Separator (Utilities),Equipment,Separator,DEMO-SAM-PID-006,16.0,11.1,bar,120.0,50.9,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-006,0,SEP-106,Samah Field,Production Station,Utilities,Production Separator (Utilities),Equipment,Separator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-P-102,1,P-102,Samah Field,Gathering Station,Gathering,Transfer Pump (Gathering),Equipment,Pump,DEMO-SAM-PID-007,10.0,4.6,bar,150.0,117.6,degC,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-SEP-107,B,SEP-107,Samah Field,Gathering Station,Separation,Production Separator (Separation),Equipment,Separator,DEMO-SAM-PID-008,10.0,7.8,bar,80.0,50.2,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-008,2,SEP-107,Samah Field,Gathering Station,Separation,Production Separator (Separation),Equipment,Separator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-K-107,0,K-107,Jalo Field,Production Station,Production,Gas Compressor (Production),Equipment,Compressor,DEMO-JAL-PID-009,40.0,27.5,bar,120.0,59.5,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-009,A,K-107,Jalo Field,Production Station,Production,Gas Compressor (Production),Equipment,Compressor,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-SEP-108,A,SEP-108,Jalo Field,Production Station,Utilities,Production Separator (Utilities),Equipment,Separator,DEMO-JAL-PID-010,100.0,77.4,bar,120.0,48.4,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-010,B,SEP-108,Jalo Field,Production Station,Utilities,Production Separator (Utilities),Equipment,Separator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-K-108,A,K-108,Jalo Field,Gathering Station,Gathering,Gas Compressor (Gathering),Equipment,Compressor,DEMO-JAL-PID-011,63.0,48.7,bar,100.0,75.2,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-011,1,K-108,Jalo Field,Gathering Station,Gathering,Gas Compressor (Gathering),Equipment,Compressor,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-M-103,B,M-103,Jalo Field,Gathering Station,Separation,Electric Motor (Separation),Equipment,Motor,DEMO-JAL-PID-012,25.0,17.0,bar,100.0,64.5,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-012,2,M-103,Jalo Field,Gathering Station,Separation,Electric Motor (Separation),Equipment,Motor,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-VS-105,1,VS-105,Faregh Field,Production Station,Production,Pressure Vessel (Production),Equipment,Pressure Vessel,DEMO-FAR-PID-013,25.0,18.9,bar,105.0,55.8,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-FAR-PID-013,2,VS-105,Faregh Field,Production Station,Production,Pressure Vessel (Production),Equipment,Pressure Vessel,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-TK-102,X,TK-102,Faregh Field,Production Station,Utilities,Storage Tank (Utilities),Equipment,Tank,DEMO-FAR-PID-014,25.0,16.3,bar,100.0,50.6,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-FAR-PID-014,1,TK-102,Faregh Field,Production Station,Utilities,Storage Tank (Utilities),Equipment,Tank,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-TK-103,0,TK-103,Faregh Field,Gathering Station,Gathering,Storage Tank (Gathering),Equipment,Tank,DEMO-FAR-PID-015,10.0,4.2,bar,80.0,42.7,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-FAR-PID-015,0,TK-103,Faregh Field,Gathering Station,Gathering,Storage Tank (Gathering),Equipment,Tank,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-TK-104,0,TK-104,Faregh Field,Gathering Station,Separation,Replacement unit - see vendor note,Equipment,Tank,DEMO-FAR-PID-016,16.0,10.0,bar,150.0,66.7,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-FAR-PID-016,2,TK-104,Faregh Field,Gathering Station,Separation,Storage Tank (Separation),Equipment,Tank,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-VS-106,2,VS-106,Dahra Field,Production Station,Production,Replacement unit - see vendor note,Equipment,Pressure Vessel,DEMO-DAH-PID-017,10.0,5.7,bar,120.0,50.0,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DAH-PID-017,A,VS-106,Dahra Field,Production Station,Production,Pressure Vessel (Production),Equipment,Pressure Vessel,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-P-103,2,P-103,Dahra Field,Production Station,Utilities,Transfer Pump (Utilities),Equipment,Pump,DEMO-DAH-PID-018,25.0,13.5,bar,100.0,62.4,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DAH-PID-018,A,P-103,Dahra Field,Production Station,Utilities,Transfer Pump (Utilities),Equipment,Pump,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-SEP-109,B,SEP-109,Dahra Field,Gathering Station,Gathering,Production Separator (Gathering),Equipment,Separator,DEMO-DAH-PID-019,16.0,7.5,bar,100.0,77.0,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DAH-PID-019,0,SEP-109,Dahra Field,Gathering Station,Gathering,Production Separator (Gathering),Equipment,Separator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-E-106,B,E-106,Dahra Field,Gathering Station,Separation,Shell and Tube Exchanger (Separation),Equipment,Heat Exchanger,DEMO-DAH-PID-020,25.0,18.6,bar,100.0,48.9,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DAH-PID-020,1,E-106,Dahra Field,Gathering Station,Separation,Shell and Tube Exchanger (Separation),Equipment,Heat Exchanger,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-M-104,0,M-104,Es Sider Terminal,Export Terminal,Export,Electric Motor (Export),Equipment,Motor,DEMO-ESD-PID-021,25.0,11.9,bar,100.0,53.1,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-ESD-PID-021,2,M-104,Es Sider Terminal,Export Terminal,Export,Electric Motor (Export),Equipment,Motor,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-TK-105,0,TK-105,Es Sider Terminal,Export Terminal,Metering,Storage Tank (Metering),Equipment,Tank,DEMO-ESD-PID-022,25.0,11.2,bar,150.0,118.2,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-ESD-PID-022,A,TK-105,Es Sider Terminal,Export Terminal,Metering,Storage Tank (Metering),Equipment,Tank,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-TK-106,B,TK-106,Es Sider Terminal,Tank Farm,Storage,Storage Tank (Storage),Equipment,Tank,DEMO-ESD-PID-023,10.0,6.9,bar,80.0,42.0,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-ESD-PID-023,2,TK-106,Es Sider Terminal,Tank Farm,Storage,Storage Tank (Storage),Equipment,Tank,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-G-105,1,G-105,Es Sider Terminal,Tank Farm,Pumping,Replacement unit - see vendor note,Equipment,Generator,DEMO-ESD-PID-024,63.0,36.2,bar,100.0,60.8,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-ESD-PID-024,B,G-105,Es Sider Terminal,Tank Farm,Pumping,Diesel Generator (Pumping),Equipment,Generator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-M-105,0,M-105,Waha Field,Production Station,Production,Electric Motor (Production),Equipment,Heat Exchanger,DEMO-WAH-PID-001,40.0,26.6,bar,80.0,36.0,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-001,2,M-105,Waha Field,Production Station,Production,Electric Motor (Production),Equipment,Motor,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-VS-107,A,VS-107,Waha Field,Production Station,Utilities,Pressure Vessel (Utilities),Equipment,Pressure Vessel,DEMO-WAH-PID-002,25.0,13.0,bar,150.0,67.6,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-002,1,VS-107,Waha Field,Production Station,Utilities,Pressure Vessel (Utilities),Equipment,Pressure Vessel,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-G-106,1,G-106,Waha Field,Gathering Station,Gathering,Diesel Generator (Gathering),Equipment,Generator,DEMO-WAH-PID-003,100.0,56.2,bar,125.0,73.3,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-003,2,G-106,Waha Field,Gathering Station,Gathering,Diesel Generator (Gathering),Equipment,Generator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-TK-107,A,TK-107,Waha Field,Gathering Station,Separation,Storage Tank (Separation),Equipment,Tank,DEMO-WAH-PID-004,16.0,8.5,bar,150.0,86.5,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-004,2,TK-107,Waha Field,Gathering Station,Separation,Storage Tank (Separation),Equipment,Tank,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-VS-108,B,VS-108,Samah Field,Production Station,Production,Pressure Vessel (Production),Equipment,Pressure Vessel,DEMO-SAM-PID-005,40.0,26.6,bar,100.0,64.8,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-005,A,VS-108,Samah Field,Production Station,Production,Pressure Vessel (Production),Equipment,Pressure Vessel,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-E-107,0,E-107,Samah Field,Production Station,Utilities,Shell and Tube Exchanger (Utilities),Equipment,Heat Exchanger,DEMO-SAM-PID-006,100.0,45.9,bar,120.0,50.2,degC,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-K-109,2,K-109,Samah Field,Gathering Station,Gathering,Gas Compressor (Gathering),Equipment,Compressor,DEMO-SAM-PID-007,40.0,27.1,bar,150.0,89.7,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-007,B,K-109,Samah Field,Gathering Station,Gathering,Gas Compressor (Gathering),Equipment,Compressor,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-SEP-110,0,SEP-110,Samah Field,Gathering Station,Separation,Production Separator (Separation),Equipment,Separator,DEMO-SAM-PID-008,100.0,48.8,bar,80.0,57.7,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-008,2,SEP-110,Samah Field,Gathering Station,Separation,Production Separator (Separation),Equipment,Separator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-P-104,A,P-104,Jalo Field,Production Station,Production,Transfer Pump (Production),Equipment,Pump,DEMO-JAL-PID-009,63.0,45.4,bar,100.0,66.7,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-009,A,P-104,Jalo Field,Production Station,Production,Transfer Pump (Production),Equipment,Pump,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-F-102,B,F-102,Jalo Field,Production Station,Utilities,Cartridge Filter (Utilities),Equipment,Filter,DEMO-JAL-PID-010,63.0,43.9,bar,150.0,88.5,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-010,B,F-102,Jalo Field,Production Station,Utilities,Cartridge Filter (Utilities),Equipment,Filter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-E-108,X,E-108,Jalo Field,Gathering Station,Gathering,Shell and Tube Exchanger (Gathering),Equipment,Heat Exchanger,DEMO-JAL-PID-011,100.0,49.6,bar,120.0,69.1,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-011,1,E-108,Jalo Field,Gathering Station,Gathering,Shell and Tube Exchanger (Gathering),Equipment,Heat Exchanger,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Equipment Datasheet,DEMO-DS-E-109,A,E-109,Jalo Field,Gathering Station,Separation,Shell and Tube Exchanger (Separation),Equipment,Heat Exchanger,DEMO-JAL-PID-012,25.0,11.4,psi,120.0,59.1,degC,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-012,2,E-109,Jalo Field,Gathering Station,Separation,Shell and Tube Exchanger (Separation),Equipment,Heat Exchanger,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+Line List,DEMO-WAH-LL-001,B,L-101,Waha Field,Production Station,Production,Injection Water line,Line,Line,DEMO-WAH-PID-001,25.0,16.1,bar,100.0,48.3,degC,16.0,Stainless Steel,Injection Water,K-106,E-105,FICTIONAL SAMPLE DATA
+Line List,DEMO-WAH-LL-001,B,L-102,Waha Field,Production Station,Utilities,Gas line,Line,Line,DEMO-WAH-PID-002,16.0,12.8,bar,100.0,78.1,degC,14.0,Other / Unknown,Gas,K-101,E-105,FICTIONAL SAMPLE DATA
+Line List,DEMO-WAH-LL-001,B,L-103,Waha Field,Gathering Station,Gathering,Crude Oil line,Line,Line,DEMO-WAH-PID-003,16.0,9.9,bar,65.0,43.7,degC,12.0,RTP,Crude Oil,K-106,SEP-105,FICTIONAL SAMPLE DATA
+Line List,DEMO-WAH-LL-001,B,L-104,Waha Field,Gathering Station,Separation,Multiphase line,Line,Line,DEMO-WAH-PID-004,16.0,8.5,bar,65.0,37.1,degC,2.0,RTP,Multiphase,M-105,K-101,FICTIONAL SAMPLE DATA
+Line List,DEMO-SAM-LL-001,1,L-105,Samah Field,Production Station,Production,Multiphase line,Line,Line,DEMO-SAM-PID-005,63.0,38.9,bar,100.0,75.2,degC,10.0,Carbon Steel,Multiphase,SEP-106,SEP-101,FICTIONAL SAMPLE DATA
+Line List,DEMO-SAM-LL-001,1,L-106,Samah Field,Production Station,Utilities,Crude Oil line,Line,Line,DEMO-SAM-PID-006,16.0,9.3,bar,80.0,34.2,degC,10.0,Composite,Crude Oil,M-101,VS-108,FICTIONAL SAMPLE DATA
+Line List,DEMO-SAM-LL-001,1,L-107,Samah Field,Gathering Station,Gathering,Produced Water line,Line,Line,DEMO-SAM-PID-007,40.0,21.8,bar,80.0,53.4,degC,6.0,Carbon Steel,Produced Water,M-101,E-107,FICTIONAL SAMPLE DATA
+Line List,DEMO-SAM-LL-001,1,L-108,Samah Field,Gathering Station,Separation,Injection Water line,Line,Line,DEMO-SAM-PID-008,55.0,19.3,bar,65.0,30.3,degC,3.0,RTP,Injection Water,SEP-106,E-101,FICTIONAL SAMPLE DATA
+Line List,DEMO-JAL-LL-001,0,L-109,Jalo Field,Production Station,Production,Crude Oil line,Line,Line,DEMO-JAL-PID-009,25.0,13.4,bar,80.0,56.7,degC,6.0,Composite,Crude Oil,E-109,G-103,FICTIONAL SAMPLE DATA
+Line List,DEMO-JAL-LL-001,0,L-110,Jalo Field,Production Station,Utilities,Gas line,Line,Line,DEMO-JAL-PID-010,10.0,6.8,bar,100.0,53.6,degC,3.0,Other / Unknown,Gas,P-104,K-108,FICTIONAL SAMPLE DATA
+Line List,DEMO-JAL-LL-001,0,L-111,Jalo Field,Gathering Station,Gathering,Produced Water line,Line,Line,DEMO-JAL-PID-011,100.0,56.2,bar,100.0,60.9,degC,12.0,Carbon Steel,Produced Water,E-108,M-103,FICTIONAL SAMPLE DATA
+Line List,DEMO-JAL-LL-001,0,L-112,Jalo Field,Gathering Station,Separation,Gas line,Line,Line,DEMO-JAL-PID-012,20.0,15.8,bar,65.0,28.3,degC,6.0,RTP,Gas,F-102,K-107,FICTIONAL SAMPLE DATA
+Line List,DEMO-FAR-LL-001,1,L-113,Faregh Field,Production Station,Production,Crude Oil line,Line,Line,DEMO-FAR-PID-013,25.0,19.9,bar,65.0,30.7,degC,16.0,RTP,Crude Oil,TK-103,K-104,FICTIONAL SAMPLE DATA
+Line List,DEMO-FAR-LL-001,1,L-114,Faregh Field,Production Station,Utilities,Crude Oil line,Line,Line,DEMO-FAR-PID-014,25.0,20.8,bar,80.0,34.7,degC,20.0,Composite,Crude Oil,VS-105,TK-104,FICTIONAL SAMPLE DATA
+Line List,DEMO-FAR-LL-001,1,L-115,Faregh Field,Gathering Station,Gathering,Multiphase line,Line,Line,DEMO-FAR-PID-015,10.0,7.8,bar,120.0,52.5,degC,16.0,Other / Unknown,Multiphase,TK-104,TK-102,FICTIONAL SAMPLE DATA
+Line List,DEMO-FAR-LL-001,1,L-116,Faregh Field,Gathering Station,Separation,Injection Water line,Line,Line,DEMO-FAR-PID-016,25.0,15.6,bar,80.0,46.5,degC,10.0,Composite,Injection Water,TK-102,VS-103,FICTIONAL SAMPLE DATA
+Line List,DEMO-DAH-LL-001,2,L-117,Dahra Field,Production Station,Production,Injection Water line,Line,Line,DEMO-DAH-PID-017,40.0,22.7,bar,100.0,69.5,degC,4.0,Carbon Steel,Injection Water,E-103,P-103,FICTIONAL SAMPLE DATA
+Line List,DEMO-DAH-LL-001,2,L-118,Dahra Field,Production Station,Utilities,Produced Water line,Line,Line,DEMO-DAH-PID-018,40.0,20.2,bar,100.0,61.4,degC,8.0,Carbon Steel,Produced Water,VS-104,SEP-104,FICTIONAL SAMPLE DATA
+Line List,DEMO-DAH-LL-001,2,L-119,Dahra Field,Gathering Station,Gathering,Multiphase line,Line,Line,DEMO-DAH-PID-019,16.0,12.9,bar,120.0,75.6,degC,3.0,Other / Unknown,Multiphase,SEP-104,P-103,FICTIONAL SAMPLE DATA
+Line List,DEMO-DAH-LL-001,2,L-120,Dahra Field,Gathering Station,Separation,Multiphase line,Line,Line,DEMO-DAH-PID-020,16.0,12.6,bar,80.0,44.8,degC,3.0,Composite,Multiphase,VS-106,SEP-109,FICTIONAL SAMPLE DATA
+Line List,DEMO-ESD-LL-001,2,L-121,Es Sider Terminal,Export Terminal,Export,Produced Water line,Line,Line,DEMO-ESD-PID-021,40.0,27.8,bar,120.0,68.0,degC,3.0,Stainless Steel,Produced Water,M-104,K-105,FICTIONAL SAMPLE DATA
+Line List,DEMO-ESD-LL-001,2,L-122,Es Sider Terminal,Export Terminal,Metering,Injection Water line,Line,Line,DEMO-ESD-PID-022,16.0,9.7,bar,100.0,64.8,degC,14.0,Other / Unknown,Injection Water,G-105,TK-101,FICTIONAL SAMPLE DATA
+Line List,DEMO-ESD-LL-001,2,L-123,Es Sider Terminal,Tank Farm,Storage,Produced Water line,Line,Line,DEMO-ESD-PID-023,40.0,27.7,bar,100.0,46.3,degC,4.0,Stainless Steel,Produced Water,P-101,G-105,FICTIONAL SAMPLE DATA
+Line List,DEMO-ESD-LL-001,2,L-124,Es Sider Terminal,Tank Farm,Pumping,Gas line,Line,Line,DEMO-ESD-PID-024,16.0,8.4,bar,80.0,39.5,degC,16.0,Composite,Gas,M-104,TK-105,FICTIONAL SAMPLE DATA
+Line List,DEMO-WAH-LL-001,B,L-125,Waha Field,Production Station,Production,Produced Water line,Line,Line,DEMO-WAH-PID-001,16.0,12.6,bar,65.0,27.9,degC,8.0,RTP,Produced Water,G-102,G-106,FICTIONAL SAMPLE DATA
+Line List,DEMO-WAH-LL-001,B,L-126,Waha Field,Production Station,Utilities,Gas line,Line,Line,DEMO-WAH-PID-002,16.0,13.3,bar,100.0,60.0,degC,12.0,Stainless Steel,Gas,G-101,SEP-105,FICTIONAL SAMPLE DATA
+Line List,DEMO-WAH-LL-001,B,L-127,Waha Field,Gathering Station,Gathering,Injection Water line,Line,Line,DEMO-WAH-PID-003,10.0,5.1,bar,100.0,49.2,degC,8.0,Other / Unknown,Injection Water,TK-107,E-105,FICTIONAL SAMPLE DATA
+Line List,DEMO-WAH-LL-001,B,L-128,Waha Field,Gathering Station,Separation,Multiphase line,Line,Line,DEMO-WAH-PID-004,16.0,9.0,bar,80.0,50.7,degC,8.0,Composite,Multiphase,SEP-105,M-105,FICTIONAL SAMPLE DATA
+Line List,DEMO-SAM-LL-001,1,L-129,Samah Field,Production Station,Production,Gas line,Line,Line,DEMO-SAM-PID-005,100.0,80.0,bar,100.0,53.2,degC,3.0,Carbon Steel,Gas,P-102,SEP-106,FICTIONAL SAMPLE DATA
+Line List,DEMO-SAM-LL-001,1,L-130,Samah Field,Production Station,Utilities,Gas line,Line,Line,DEMO-SAM-PID-006,25.0,15.3,bar,65.0,51.2,degC,8.0,RTP,Gas,SEP-107,K-102,FICTIONAL SAMPLE DATA
+Line List,DEMO-SAM-LL-001,1,L-131,Samah Field,Gathering Station,Gathering,Injection Water line,Line,Line,DEMO-SAM-PID-007,16.0,11.5,bar,100.0,59.9,degC,10.0,Other / Unknown,Injection Water,M-101,SEP-101,FICTIONAL SAMPLE DATA
+Line List,DEMO-SAM-LL-001,1,L-132,Samah Field,Gathering Station,Separation,Multiphase line,Line,Line,DEMO-SAM-PID-008,63.0,34.2,bar,120.0,94.7,degC,16.0,Stainless Steel,Multiphase,E-101,G-104,FICTIONAL SAMPLE DATA
+Line List,DEMO-JAL-LL-001,0,L-133,Jalo Field,Production Station,Production,Multiphase line,Line,Line,DEMO-JAL-PID-009,63.0,36.5,bar,120.0,88.4,degC,3.0,Stainless Steel,Multiphase,SEP-102,P-104,FICTIONAL SAMPLE DATA
+Line List,DEMO-JAL-LL-001,0,L-134,Jalo Field,Production Station,Utilities,Gas line,Line,Line,DEMO-JAL-PID-010,100.0,79.2,bar,120.0,95.1,degC,12.0,Stainless Steel,Gas,K-107,P-104,FICTIONAL SAMPLE DATA
+Line List,DEMO-JAL-LL-001,0,L-135,Jalo Field,Gathering Station,Gathering,Crude Oil line,Line,Line,DEMO-JAL-PID-011,16.0,12.3,bar,65.0,48.2,degC,8.0,RTP,Crude Oil,P-104,E-102,FICTIONAL SAMPLE DATA
+Line List,DEMO-JAL-LL-001,0,L-136,Jalo Field,Gathering Station,Separation,Injection Water line,Line,Line,DEMO-JAL-PID-012,63.0,50.6,bar,120.0,69.4,degC,16.0,Stainless Steel,Injection Water,K-107,F-102,FICTIONAL SAMPLE DATA
+Line List,DEMO-FAR-LL-001,1,L-137,Faregh Field,Production Station,Production,Produced Water line,Line,Line,DEMO-FAR-PID-013,16.0,11.2,bar,100.0,49.3,degC,6.0,Other / Unknown,Produced Water,TK-102,TK-103,FICTIONAL SAMPLE DATA
+Line List,DEMO-FAR-LL-001,1,L-138,Faregh Field,Production Station,Utilities,Produced Water line,Line,Line,DEMO-FAR-PID-014,25.0,20.9,bar,80.0,36.0,degC,16.0,Composite,Produced Water,TK-103,VS-103,FICTIONAL SAMPLE DATA
+Line List,DEMO-FAR-LL-001,1,L-139,Faregh Field,Gathering Station,Gathering,Produced Water line,Line,Line,DEMO-FAR-PID-015,100.0,80.5,bar,80.0,63.0,degC,12.0,Carbon Steel,Produced Water,TK-104,K-103,FICTIONAL SAMPLE DATA
+Line List,DEMO-FAR-LL-001,1,L-140,Faregh Field,Gathering Station,Separation,Gas line,Line,Line,DEMO-FAR-PID-016,25.0,15.8,bar,80.0,42.1,degC,20.0,Composite,Gas,VS-102,TK-103,FICTIONAL SAMPLE DATA
+Line List,DEMO-DAH-LL-001,2,L-141,Dahra Field,Production Station,Production,Gas line,Line,Line,DEMO-DAH-PID-017,10.0,7.6,bar,120.0,68.8,degC,6.0,Other / Unknown,Gas,E-103,E-106,FICTIONAL SAMPLE DATA
+Line List,DEMO-DAH-LL-001,2,L-142,Dahra Field,Production Station,Utilities,Crude Oil line,Line,Line,DEMO-DAH-PID-018,16.0,12.5,bar,65.0,33.6,degC,12.0,RTP,Crude Oil,VS-106,SEP-103,FICTIONAL SAMPLE DATA
+Line List,DEMO-DAH-LL-001,2,L-143,Dahra Field,Gathering Station,Gathering,Produced Water line,Line,Line,DEMO-DAH-PID-019,100.0,71.3,bar,120.0,66.4,degC,3.0,Stainless Steel,Produced Water,SEP-104,E-103,FICTIONAL SAMPLE DATA
+Line List,DEMO-DAH-LL-001,2,L-144,Dahra Field,Gathering Station,Separation,Gas line,Line,Line,DEMO-DAH-PID-020,10.0,5.9,bar,80.0,32.3,degC,16.0,Other / Unknown,Gas,E-106,P-103,FICTIONAL SAMPLE DATA
+Line List,DEMO-ESD-LL-001,2,L-145,Es Sider Terminal,Export Terminal,Export,Injection Water line,Line,Line,DEMO-ESD-PID-021,10.0,7.2,bar,80.0,45.6,degC,8.0,Other / Unknown,Injection Water,G-105,TK-101,FICTIONAL SAMPLE DATA
+Line List,DEMO-ESD-LL-001,2,L-146,Es Sider Terminal,Export Terminal,Metering,Multiphase line,Line,Line,DEMO-ESD-PID-022,100.0,70.1,bar,100.0,79.7,degC,10.0,Stainless Steel,Multiphase,P-101,G-105,FICTIONAL SAMPLE DATA
+Line List,DEMO-ESD-LL-001,2,L-147,Es Sider Terminal,Tank Farm,Storage,Multiphase line,Line,Line,DEMO-ESD-PID-023,16.0,12.3,bar,80.0,39.4,degC,8.0,Composite,Multiphase,K-105,M-104,FICTIONAL SAMPLE DATA
+Line List,DEMO-ESD-LL-001,2,L-148,Es Sider Terminal,Tank Farm,Pumping,Crude Oil line,Line,Line,DEMO-ESD-PID-024,63.0,38.3,bar,120.0,69.2,degC,2.0,Stainless Steel,Crude Oil,TK-101,TK-105,FICTIONAL SAMPLE DATA
+Line List,DEMO-WAH-LL-001,B,L-149,Waha Field,Production Station,Production,Produced Water line,Line,Line,DEMO-WAH-PID-001,63.0,34.4,bar,100.0,61.6,degC,6.0,Carbon Steel,Produced Water,TK-107,K-106,FICTIONAL SAMPLE DATA
+Line List,DEMO-WAH-LL-001,B,L-150,Waha Field,Production Station,Utilities,Crude Oil line,Line,Line,DEMO-WAH-PID-002,63.0,52.7,bar,100.0,45.6,degC,16.0,Stainless Steel,Crude Oil,F-101,E-105,FICTIONAL SAMPLE DATA
+Line List,DEMO-WAH-LL-001,B,L-151,Waha Field,Gathering Station,Gathering,Gas line,Line,Line,DEMO-WAH-PID-003,16.0,8.7,bar,80.0,43.8,degC,20.0,Other / Unknown,Gas,K-106,K-101,FICTIONAL SAMPLE DATA
+Line List,DEMO-WAH-LL-001,B,L-152,Waha Field,Gathering Station,Separation,Produced Water line,Line,Line,DEMO-WAH-PID-004,46.0,8.1,bar,120.0,90.4,degC,16.0,Other / Unknown,Produced Water,E-105,G-101,FICTIONAL SAMPLE DATA
+Line List,DEMO-SAM-LL-001,1,L-153,Samah Field,Production Station,Production,Multiphase line,Line,Line,DEMO-SAM-PID-005,100.0,54.9,bar,120.0,93.4,degC,3.0,Carbon Steel,Multiphase,G-104,K-109,FICTIONAL SAMPLE DATA
+Line List,DEMO-SAM-LL-001,1,L-154,Samah Field,Production Station,Utilities,Multiphase line,Line,Line,DEMO-SAM-PID-006,25.0,15.7,bar,80.0,62.4,degC,16.0,Carbon Steel,Multiphase,VS-108,E-101,FICTIONAL SAMPLE DATA
+Line List,DEMO-SAM-LL-001,1,L-155,Samah Field,Gathering Station,Gathering,Multiphase line,Line,Line,DEMO-SAM-PID-007,10.0,8.3,bar,100.0,51.2,degC,12.0,Other / Unknown,Multiphase,K-109,K-102,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-001,2,TI-101,Waha Field,Production Station,Production,Temperature Temperature Indicator,Instrument,Temperature Indicator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-008,2,PSH-101,Samah Field,Gathering Station,Separation,Pressure Protection Switch,Instrument,Switch,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-FAR-PID-015,0,PI-101,Faregh Field,Gathering Station,Gathering,Pressure Pressure Indicator,Instrument,Pressure Indicator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-ESD-PID-022,A,TT-101,Es Sider Terminal,Export Terminal,Metering,Temperature Temperature Transmitter,Instrument,Temperature Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-005,A,PSH-102,Samah Field,Production Station,Production,Pressure Protection Switch,Instrument,Switch,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-012,2,PSH-103,Jalo Field,Gathering Station,Separation,Pressure Protection Switch,Instrument,Switch,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DAH-PID-019,0,FCV-101,Dahra Field,Gathering Station,Gathering,Flow Control Control Valve,Instrument,Control Valve,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-002,1,FT-101,Waha Field,Production Station,Utilities,Flow Flow Transmitter,Instrument,Flow Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-009,A,TT-102,Jalo Field,Production Station,Production,Temperature Temperature Transmitter,Instrument,Temperature Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-FAR-PID-016,2,PSH-104,Faregh Field,Gathering Station,Separation,Pressure Protection Switch,Instrument,Switch,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-ESD-PID-023,2,PSH-105,Es Sider Terminal,Tank Farm,Storage,Pressure Protection Switch,Instrument,Switch,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-006,0,TI-102,Samah Field,Production Station,Utilities,Temperature Temperature Indicator,Instrument,Temperature Indicator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-FAR-PID-013,2,PT-101,Faregh Field,Production Station,Production,Pressure Pressure Transmitter,Instrument,Pressure Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DAH-PID-020,1,FT-102,Dahra Field,Gathering Station,Separation,Flow Flow Transmitter,Instrument,Flow Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-003,2,FT-103,Waha Field,Gathering Station,Gathering,Flow Flow Transmitter,Instrument,Flow Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-010,B,TI-103,Jalo Field,Production Station,Utilities,Temperature Temperature Indicator,Instrument,Temperature Indicator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DAH-PID-017,A,FT-104,Dahra Field,Production Station,Production,Flow Flow Transmitter,Instrument,Flow Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-ESD-PID-024,B,PSH-106,Es Sider Terminal,Tank Farm,Pumping,Pressure Protection Switch,Instrument,Switch,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DAH-PID-017,A,TI-104,Samah Field,Gathering Station,Gathering,Temperature Temperature Indicator,Instrument,Temperature Indicator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-FAR-PID-014,1,PT-102,Faregh Field,Production Station,Utilities,Pressure Pressure Transmitter,Instrument,Pressure Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-ESD-PID-021,2,FCV-102,Es Sider Terminal,Export Terminal,Export,Flow Control Control Valve,Instrument,Control Valve,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-004,2,PSH-107,Waha Field,Gathering Station,Separation,Pressure Protection Switch,Instrument,Switch,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-011,1,PSH-108,Jalo Field,Gathering Station,Gathering,Pressure Protection Switch,Instrument,Switch,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DAH-PID-018,A,PSH-109,Dahra Field,Production Station,Utilities,Pressure Protection Switch,Instrument,Switch,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-001,2,TI-105,Waha Field,Production Station,Production,Temperature Temperature Indicator,Instrument,Temperature Indicator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-008,2,PI-102,Samah Field,Gathering Station,Separation,Pressure Pressure Indicator,Instrument,Pressure Indicator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-FAR-PID-015,0,TI-106,Faregh Field,Gathering Station,Gathering,Temperature Temperature Indicator,Instrument,Level Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-ESD-PID-022,A,FT-105,Es Sider Terminal,Export Terminal,Metering,Flow Flow Transmitter,Instrument,Flow Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-005,A,TI-107,Samah Field,Production Station,Production,Temperature Temperature Indicator,Instrument,Temperature Indicator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DAH-PID-019,0,PSH-110,Dahra Field,Gathering Station,Gathering,Pressure Protection Switch,Instrument,Switch,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-002,1,TT-104,Waha Field,Production Station,Utilities,Temperature Temperature Transmitter,Instrument,Temperature Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-009,A,PSH-111,Jalo Field,Production Station,Production,Pressure Protection Switch,Instrument,Switch,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-FAR-PID-016,2,FT-106,Faregh Field,Gathering Station,Separation,Flow Flow Transmitter,Instrument,Flow Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-ESD-PID-023,2,FT-107,Es Sider Terminal,Tank Farm,Storage,Flow Flow Transmitter,Instrument,Flow Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-006,0,LT-101,Samah Field,Production Station,Utilities,Level Level Transmitter,Instrument,Flow Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-FAR-PID-013,2,TT-105,Faregh Field,Production Station,Production,Temperature Temperature Transmitter,Instrument,Temperature Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DAH-PID-020,1,PI-103,Dahra Field,Gathering Station,Separation,Pressure Pressure Indicator,Instrument,Pressure Indicator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-003,2,FT-108,Waha Field,Gathering Station,Gathering,Flow Flow Transmitter,Instrument,Flow Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-010,B,TI-108,Jalo Field,Production Station,Utilities,Temperature Temperature Indicator,Instrument,Temperature Indicator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-ESD-PID-024,B,FCV-103,Es Sider Terminal,Tank Farm,Pumping,Flow Control Control Valve,Instrument,Level Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-007,B,PI-104,Samah Field,Gathering Station,Gathering,Pressure Pressure Indicator,Instrument,Pressure Indicator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-FAR-PID-014,1,FCV-104,Faregh Field,Production Station,Utilities,Flow Control Control Valve,Instrument,Control Valve,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-ESD-PID-021,2,PT-104,Es Sider Terminal,Export Terminal,Export,Pressure Pressure Transmitter,Instrument,Pressure Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DAH-PID-017,A,PSH-112,Waha Field,Gathering Station,Separation,Pressure Protection Switch,Instrument,Switch,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-011,1,TI-109,Jalo Field,Gathering Station,Gathering,Temperature Temperature Indicator,Instrument,Temperature Indicator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DAH-PID-018,A,FT-109,Dahra Field,Production Station,Utilities,Flow Flow Transmitter,Instrument,Flow Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-001,2,PSH-113,Waha Field,Production Station,Production,Pressure Protection Switch,Instrument,Switch,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-008,2,FT-110,Samah Field,Gathering Station,Separation,Flow Flow Transmitter,Instrument,Flow Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-FAR-PID-015,0,FCV-105,Faregh Field,Gathering Station,Gathering,Flow Control Control Valve,Instrument,Control Valve,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-ESD-PID-022,A,TI-110,Es Sider Terminal,Export Terminal,Metering,Temperature Temperature Indicator,Instrument,Temperature Indicator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-005,A,PSH-114,Samah Field,Production Station,Production,Pressure Protection Switch,Instrument,Switch,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DAH-PID-019,0,LT-102,Dahra Field,Gathering Station,Gathering,Level Level Transmitter,Instrument,Level Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-002,1,PI-105,Waha Field,Production Station,Utilities,Pressure Pressure Indicator,Instrument,Pressure Indicator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-JAL-PID-009,A,PSH-115,Jalo Field,Production Station,Production,Pressure Protection Switch,Instrument,Switch,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-FAR-PID-016,2,FCV-106,Faregh Field,Gathering Station,Separation,Flow Control Control Valve,Instrument,Control Valve,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-ESD-PID-023,2,TI-111,Es Sider Terminal,Tank Farm,Storage,Temperature Temperature Indicator,Instrument,Temperature Indicator,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-SAM-PID-006,0,PT-105,Samah Field,Production Station,Utilities,Pressure Pressure Transmitter,Instrument,Pressure Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-002,1,P-880,Waha Field,Production Station,Utilities,"Pump (added on P&ID, not in register)",Equipment,Pump,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-DS-VS-101,B,K-881,Waha Field,Gathering Station,Gathering,"Compressor (added on P&ID, not in register)",Equipment,Compressor,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-003,2,TK-882,Waha Field,Gathering Station,Gathering,"Tank (added on P&ID, not in register)",Equipment,Tank,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-001,2,PT-890,Waha Field,Production Station,Production,"Pressure Transmitter (added on P&ID, not in register)",Instrument,Pressure Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA
+P&ID Tag List,DEMO-WAH-PID-001,2,TT-891,Waha Field,Production Station,Production,"Temperature Transmitter (added on P&ID, not in register)",Instrument,Temperature Transmitter,,,,,,,,,,,,,FICTIONAL SAMPLE DATA

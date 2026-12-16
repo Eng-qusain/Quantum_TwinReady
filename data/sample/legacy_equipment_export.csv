@@ -1,0 +1,29 @@
+TAG_NO;EQUIP_NAME;EQUIP_TYPE;MFR;MODEL_NO;DES_PRESS;OP_PRESS;P_UNIT;P_AND_ID;DS_REF;FIELD;STATION;AREA;REMARKS
+K-501;Gas Compressor (Production);Compressor;Fictional Mfg B;M-328;10.0;6.9;BAR;DEMO-WAH-PID-001;DEMO-DS-K-101;Waha Field;Production Station;Production;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+G-501;Diesel Generator (Utilities);Generator;Fictional Mfg A;M-323;10.0;15.0;BAR;DEMO-WAH-PID-002;DEMO-DS-G-101;Waha Field;Production Station;Utilities;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+VS-501;Pressure Vessel (Gathering);Pressure Vessel;Fictional Mfg D;M-703;40.0;29.0;BAR;DEMO-WAH-PID-003;DEMO-DS-VS-101;Waha Field;Gathering Station;Gathering;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+G-502;Diesel Generator (Separation);Generator;Fictional Mfg B;M-320;25.0;13.4;BAR;DEMO-WAH-PID-004;;Waha Field;Gathering Station;Separation;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+M-501;Electric Motor (Production);Motor;Fictional Mfg A;M-847;25.0;15.4;BAR;DEMO-SAM-PID-005;DEMO-DS-M-101;Samah Field;Production Station;Production;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+E-501;Gas Compressor (Utilities);Compressor;Fictional Mfg E;M-982;63.0;39.7;BAR;DEMO-SAM-PID-006;DEMO-DS-K-102;Samah Field;Production Station;Utilities;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+E-501;Shell and Tube Exchanger (Gathering);Heat Exchanger;Fictional Mfg B;M-987;25.0;13.8;BAR;DEMO-SAM-PID-007;DEMO-DS-E-101;Samah Field;Gathering Station;Gathering;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+SEP-502;Production Separator (Production);Separator;Fictional Mfg B;M-573;63.0;32.0;BAR;DEMO-JAL-PID-009;DEMO-DS-SEP-102;Jalo Field;Production Station;Production;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+M-502;Electric Motor (Utilities);Motor;Fictional Mfg A;M-924;10.0;5.6;BAR;DEMO-JAL-PID-010;DEMO-DS-M-102;Jalo Field;Production Station;Utilities;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+E-502;Shell and Tube Exchanger (Gathering);Heat Exchanger;Fictional Mfg D;M-758;100.0;45.7;BAR;DEMO-JAL-PID-011;DEMO-DS-E-102;Jalo Field;Gathering Station;Gathering;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+G-503;Diesel Generator (Separation);Generator;Fictional Mfg C;M-324;63.0;38.0;BAR;DEMO-JAL-PID-012;DEMO-DS-G-103;Jalo Field;Gathering Station;Separation;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+K-503;Gas Compressor (Production);Compressor;Fictional Mfg D;M-710;16.0;8.9;BAR;DEMO-FAR-PID-013;;Faregh Field;Production Station;Production;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+VS-502;Pressure Vessel (Utilities);Pressure Vessel;Fictional Mfg A;M-798;25.0;17.5;BAR;DEMO-XXX-PID-999;DEMO-DS-VS-102;Faregh Field;Production Station;Utilities;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+K-504;Gas Compressor (Gathering);Compressor;Fictional Mfg B;M-564;25.0;19.5;BAR;DEMO-FAR-PID-015;DEMO-DS-K-104;Faregh Field;Gathering Station;Gathering;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+SEP-503;Pressure Vessel (Separation);Pressure Vessel;Fictional Mfg C;M-961;16.0;9.6;BAR;DEMO-FAR-PID-016;DEMO-DS-VS-103;Faregh Field;Gathering Station;Separation;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+SEP-503;Production Separator (Production);Separator;Fictional Mfg E;M-431;63.0;25.7;BAR;DEMO-DAH-PID-017;DEMO-DS-SEP-103;Dahra Field;Production Station;Production;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+E-503;Shell and Tube Exchanger (Utilities);Heat Exchanger;Fictional Mfg E;M-180;10.0;6.9;BAR;DEMO-DAH-PID-018;DEMO-DS-E-103;Dahra Field;Production Station;Utilities;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+SEP-504;Production Separator (Gathering);Separator;Fictional Mfg E;M-269;100.0;61.1;;DEMO-DAH-PID-019;DEMO-DS-SEP-104;Dahra Field;Gathering Station;Gathering;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+VS-504;Pressure Vessel (Separation);Pressure Vessel;Fictional Mfg C;M-508;100.0;66.0;BAR;DEMO-XXX-PID-999;DEMO-DS-VS-104;Dahra Field;Gathering Station;Separation;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+K-505;Gas Compressor (Export);Compressor;Fictional Mfg A;M-446;16.0;10.2;BAR;DEMO-ESD-PID-021;DEMO-DS-K-105;Es Sider Terminal;Export Terminal;Export;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+;;;;;;;;;;;;;
+P-777;Diesel Generator (Utilities);Generator;Fictional Mfg A;M-323;10.0;12 bar;BAR;DEMO-WAH-PID-002;DEMO-DS-G-101;Waha Field;Production Station;Utilities;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+VS-501;Pressure Vessel (Gathering);Pressure Vessel;Fictional Mfg D;M-703;40.0;29.0;BAR;DEMO-WAH-PID-003;DEMO-DS-VS-101;Waha Field;Gathering Station;Gathering;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+;Diesel Generator (Separation);Generator;Fictional Mfg B;M-320;25.0;13.4;BAR;DEMO-WAH-PID-004;;Waha Field;Gathering Station;Separation;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+K-778;N/A;Motor;Fictional Mfg A;M-847;25.0;15.4;BAR;DEMO-SAM-PID-005;DEMO-DS-M-101;Samah Field;Production Station;Production;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+E-501;"=HYPERLINK(""http://example.invalid"",""x"")";Compressor;Fictional Mfg E;M-982;63.0;39.7;BAR;DEMO-SAM-PID-006;DEMO-DS-K-102;Samah Field;Production Station;Utilities;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+ SEP-502;Shell and Tube Exchanger (Gathering);Heat Exchanger;Fictional Mfg B;M-987;25.0;13.8;BAR;DEMO-SAM-PID-007;DEMO-DS-E-101;Samah Field;Gathering Station;Gathering;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„
+E-109;Electric Motor (Utilities);Motor;Fictional Mfg A;M-924;10.0;5.6;furlongs;DEMO-JAL-PID-010;DEMO-DS-M-102;Jalo Field;Production Station;Utilities;„·«ÕŸ«  „‰ «·‰Ÿ«„ «·ﬁœÌ„

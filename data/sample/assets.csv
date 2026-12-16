@@ -1,0 +1,253 @@
+asset_tag,asset_name,category,system,discipline,status,field,facility,area,data_label
+WH-001,WAH-01,Well,Crude Oil Production,Wells,Under Workover,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-002,SAM-01,Well,Crude Oil Production,Wells,Suspended,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-003,JAL-01,Well,Crude Oil Production,Wells,Under Workover,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-004,FAR-01,Well,Crude Oil Production,Wells,Producing,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-005,DAH-01,Well,Crude Oil Production,Wells,Producing,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-006,WAH-02,Well,Crude Oil Production,Wells,Shut-in,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-007,SAM-02,Well,Crude Oil Production,Wells,Shut-in,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-008,JAL-02,Well,Crude Oil Production,Wells,Producing,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-009,FAR-02,Well,Crude Oil Production,Wells,Suspended,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-010,DAH-02,Well,Crude Oil Production,Wells,Producing,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-011,WAH-03,Well,Crude Oil Production,Wells,Producing,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-012,SAM-03,Well,Crude Oil Production,Wells,Producing,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-013,JAL-03,Well,Crude Oil Production,Wells,Producing,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-014,FAR-03,Well,Crude Oil Production,Wells,Suspended,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-015,DAH-03,Well,Crude Oil Production,Wells,Under Workover,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-016,WAH-04,Well,Crude Oil Production,Wells,Producing,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-017,SAM-04,Well,Crude Oil Production,Wells,Suspended,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-018,JAL-04,Well,Crude Oil Production,Wells,Under Workover,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-019,FAR-04,Well,Crude Oil Production,Wells,Producing,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-020,DAH-04,Well,Crude Oil Production,Wells,Suspended,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-021,WAH-05,Well,Crude Oil Production,Wells,Under Workover,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-022,SAM-05,Well,Crude Oil Production,Wells,Under Workover,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-023,JAL-05,Well,Crude Oil Production,Wells,Producing,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-024,FAR-05,Well,Crude Oil Production,Wells,Suspended,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-025,DAH-05,Well,Crude Oil Production,Wells,Producing,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-026,WAH-06,Well,Crude Oil Production,Wells,Shut-in,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-027,SAM-06,Well,Crude Oil Production,Wells,Suspended,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-028,JAL-06,Well,Crude Oil Production,Wells,Shut-in,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-029,FAR-06,Well,Crude Oil Production,Wells,Producing,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-030,DAH-06,Well,Crude Oil Production,Wells,Suspended,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-031,WAH-07,Well,Crude Oil Production,Wells,Under Workover,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-032,SAM-07,Well,Crude Oil Production,Wells,Producing,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-101,Line L-101,Pipeline,Crude Oil Production,Piping,Inspected,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-102,Line L-102,Pipeline,Power and Utilities,Piping,Due,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-103,Line L-103,Pipeline,Crude Oil Gathering,Piping,Due,Waha Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-104,Line L-104,Pipeline,Oil Gas Separation,Piping,Due,Waha Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-105,Line L-105,Pipeline,Crude Oil Production,Piping,Not Required,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-106,Line L-106,Pipeline,Power and Utilities,Piping,Inspected,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-107,Line L-107,Pipeline,Crude Oil Gathering,Piping,Due,Samah Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-108,Line L-108,Pipeline,Oil Gas Separation,Piping,Inspected,Samah Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-109,Line L-109,Pipeline,Crude Oil Production,Piping,Inspected,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-110,Line L-110,Pipeline,Power and Utilities,Piping,Not Required,Jalo Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-111,Line L-111,Pipeline,Crude Oil Gathering,Piping,Not Required,Jalo Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-112,Line L-112,Pipeline,Oil Gas Separation,Piping,Due,Jalo Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-113,Line L-113,Pipeline,Crude Oil Production,Piping,Overdue,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-114,Line L-114,Pipeline,Power and Utilities,Piping,Not Required,Faregh Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-115,Line L-115,Pipeline,Crude Oil Gathering,Piping,Due,Faregh Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-116,Line L-116,Pipeline,Oil Gas Separation,Piping,Due,Faregh Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-117,Line L-117,Pipeline,Crude Oil Production,Piping,Overdue,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-118,Line L-118,Pipeline,Power and Utilities,Piping,Inspected,Dahra Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-119,Line L-119,Pipeline,Crude Oil Gathering,Piping,Not Required,Dahra Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-120,Line L-120,Pipeline,Oil Gas Separation,Piping,Inspected,Dahra Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-121,Line L-121,Pipeline,Crude Export,Piping,Due,Es Sider Terminal,Export Terminal,Export,FICTIONAL SAMPLE DATA
+L-122,Line L-122,Pipeline,Custody Metering,Piping,Inspected,Es Sider Terminal,Export Terminal,Metering,FICTIONAL SAMPLE DATA
+L-123,Line L-123,Pipeline,Crude Storage,Piping,Not Required,Es Sider Terminal,Tank Farm,Storage,FICTIONAL SAMPLE DATA
+L-124,Line L-124,Pipeline,Transfer Pumping,Piping,Due,Es Sider Terminal,Tank Farm,Pumping,FICTIONAL SAMPLE DATA
+L-125,Line L-125,Pipeline,Crude Oil Production,Piping,Overdue,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-126,Line L-126,Pipeline,Power and Utilities,Piping,Inspected,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-127,Line L-127,Pipeline,Crude Oil Gathering,Piping,Inspected,Waha Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-128,Line L-128,Pipeline,Oil Gas Separation,Piping,Not Required,Waha Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-129,Line L-129,Pipeline,Crude Oil Production,Piping,Overdue,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-130,Line L-130,Pipeline,Power and Utilities,Piping,Inspected,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-131,Line L-131,Pipeline,Crude Oil Gathering,Piping,Inspected,Samah Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-132,Line L-132,Pipeline,Oil Gas Separation,Piping,Due,Samah Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-133,Line L-133,Pipeline,Crude Oil Production,Piping,Inspected,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-134,Line L-134,Pipeline,Power and Utilities,Piping,Due,Jalo Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-135,Line L-135,Pipeline,Crude Oil Gathering,Piping,Overdue,Jalo Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-136,Line L-136,Pipeline,Oil Gas Separation,Piping,Overdue,Jalo Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-137,Line L-137,Pipeline,Crude Oil Production,Piping,Inspected,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-138,Line L-138,Pipeline,Power and Utilities,Piping,Overdue,Faregh Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-139,Line L-139,Pipeline,Crude Oil Gathering,Piping,Overdue,Faregh Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-140,Line L-140,Pipeline,Oil Gas Separation,Piping,Not Required,Faregh Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-141,Line L-141,Pipeline,Crude Oil Production,Piping,Inspected,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-142,Line L-142,Pipeline,Power and Utilities,Piping,Due,Dahra Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-143,Line L-143,Pipeline,Crude Oil Gathering,Piping,Not Required,Dahra Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-144,Line L-144,Pipeline,Oil Gas Separation,Piping,Overdue,Dahra Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-145,Line L-145,Pipeline,Crude Export,Piping,Overdue,Es Sider Terminal,Export Terminal,Export,FICTIONAL SAMPLE DATA
+L-146,Line L-146,Pipeline,Custody Metering,Piping,Not Required,Es Sider Terminal,Export Terminal,Metering,FICTIONAL SAMPLE DATA
+L-147,Line L-147,Pipeline,Crude Storage,Piping,Due,Es Sider Terminal,Tank Farm,Storage,FICTIONAL SAMPLE DATA
+L-148,Line L-148,Pipeline,Transfer Pumping,Piping,Due,Es Sider Terminal,Tank Farm,Pumping,FICTIONAL SAMPLE DATA
+L-149,Line L-149,Pipeline,Crude Oil Production,Piping,Overdue,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-150,Line L-150,Pipeline,Power and Utilities,Piping,Not Required,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-151,Line L-151,Pipeline,Crude Oil Gathering,Piping,Overdue,Waha Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-152,Line L-152,Pipeline,Oil Gas Separation,Piping,Due,Waha Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-153,Line L-153,Pipeline,Crude Oil Production,Piping,Not Required,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-154,Line L-154,Pipeline,Power and Utilities,Piping,Not Required,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-155,Line L-155,Pipeline,Crude Oil Gathering,Piping,Due,Samah Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+K-101,Gas Compressor (Production),Equipment,Crude Oil Production,Mechanical,Operating,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+G-101,Diesel Generator (Utilities),Equipment,Power and Utilities,Mechanical,Standby,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+VS-101,Pressure Vessel (Gathering),Equipment,Crude Oil Gathering,Mechanical,Standby,Waha Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+G-102,Diesel Generator (Separation),Equipment,Oil Gas Separation,Mechanical,Operating,Waha Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+M-101,Electric Motor (Production),Equipment,Crude Oil Production,Mechanical,Under Maintenance,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+E-101,Gas Compressor (Utilities),Equipment,Power and Utilities,Mechanical,Operating,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+E-101,Shell and Tube Exchanger (Gathering),Equipment,Crude Oil Gathering,Mechanical,Out of Service,Samah Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+SEP_101,Production Separator (Separation),Equipment,Oil Gas Separation,Mechanical,Operating,Samah Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+SEP-102,Production Separator (Production),Equipment,Crude Oil Production,Mechanical,Standby,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+M-102,Electric Motor (Utilities),Equipment,Power and Utilities,Mechanical,Out of Service,Jalo Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+E-102,Shell and Tube Exchanger (Gathering),Equipment,Crude Oil Gathering,Mechanical,Out of Service,Jalo Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+G-103,Diesel Generator (Separation),Equipment,Oil Gas Separation,Mechanical,Operating,Jalo Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+K-103,Gas Compressor (Production),Equipment,Crude Oil Production,Mechanical,Under Maintenance,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+VS-102,Pressure Vessel (Utilities),Equipment,Power and Utilities,Mechanical,Out of Service,Faregh Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+K-104,Gas Compressor (Gathering),Equipment,Crude Oil Gathering,Mechanical,Out of Service,Faregh Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+SEP-103,Pressure Vessel (Separation),Equipment,Oil Gas Separation,Mechanical,Out of Service,Faregh Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+SEP-103,Production Separator (Production),Equipment,Crude Oil Production,Mechanical,Out of Service,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+E-103,Shell and Tube Exchanger (Utilities),Equipment,Power and Utilities,Mechanical,Standby,Dahra Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+SEP-104,Production Separator (Gathering),Equipment,Crude Oil Gathering,Mechanical,Standby,Dahra Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+VS-104,Pressure Vessel (Separation),Equipment,Oil Gas Separation,Mechanical,Under Maintenance,Dahra Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+K-105,Gas Compressor (Export),Equipment,Crude Export,Mechanical,Standby,Es Sider Terminal,Export Terminal,Export,FICTIONAL SAMPLE DATA
+P-101,Transfer Pump (Metering),Equipment,Custody Metering,Mechanical,Standby,Es Sider Terminal,Export Terminal,Metering,FICTIONAL SAMPLE DATA
+TK-101,Storage Tank (Storage),Equipment,Crude Storage,Mechanical,Under Maintenance,Es Sider Terminal,Tank Farm,Storage,FICTIONAL SAMPLE DATA
+E-104,Shell and Tube Exchanger (Pumping),Equipment,Transfer Pumping,Mechanical,Under Maintenance,Es Sider Terminal,Tank Farm,Pumping,FICTIONAL SAMPLE DATA
+ F-101,Cartridge Filter (Production),Equipment,Crude Oil Production,Mechanical,Operating,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+E-105,Shell and Tube Exchanger (Utilities),Equipment,Power and Utilities,Mechanical,Standby,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+K-106,Gas Compressor (Gathering),Equipment,Crude Oil Gathering,Mechanical,Standby,Waha Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+SEP-105,Production Separator (Separation),Equipment,Oil Gas Separation,Mechanical,Operating,Waha Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+G-104,Diesel Generator (Production),Equipment,Crude Oil Production,Mechanical,Under Maintenance,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+SEP-106,Production Separator (Utilities),Equipment,Power and Utilities,Mechanical,Out of Service,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+P-102,Transfer Pump (Gathering),Equipment,Crude Oil Gathering,Mechanical,Operating,Samah Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+SEP107,Production Separator (Separation),Equipment,Oil Gas Separation,Mechanical,Operating,Samah Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+K-107,Gas Compressor (Production),Equipment,Crude Oil Production,Mechanical,Under Maintenance,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+SEP-108,Production Separator (Utilities),Equipment,Power and Utilities,Mechanical,Operating,Jalo Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+K-108,Gas Compressor (Gathering),Equipment,Crude Oil Gathering,Mechanical,Standby,Jalo Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+M-103,,Equipment,Oil Gas Separation,Mechanical,Operating,Jalo Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+VS-105,Pressure Vessel (Production),Equipment,Crude Oil Production,Mechanical,Standby,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+TK-102,Storage Tank (Utilities),Equipment,Power and Utilities,Mechanical,Under Maintenance,Faregh Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+TK-103,,Equipment,Crude Oil Gathering,Mechanical,Standby,Faregh Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+TK-104,Storage Tank (Separation),Equipment,Oil Gas Separation,Mechanical,Standby,Faregh Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+VS-106,Pressure Vessel (Production),Equipment,Crude Oil Production,Mechanical,Out of Service,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+SEP-109,Transfer Pump (Utilities),Equipment,Power and Utilities,Mechanical,Under Maintenance,Dahra Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+SEP-109,Production Separator (Gathering),Equipment,Crude Oil Gathering,Mechanical,Under Maintenance,Dahra Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+E-106,Shell and Tube Exchanger (Separation),Equipment,Oil Gas Separation,Mechanical,Under Maintenance,Dahra Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+M-104,Electric Motor (Export),Equipment,Crude Export,Mechanical,Operating,Es Sider Terminal,Export Terminal,Export,FICTIONAL SAMPLE DATA
+TK-105,Storage Tank (Metering),Equipment,Custody Metering,Mechanical,Standby,Es Sider Terminal,Export Terminal,Metering,FICTIONAL SAMPLE DATA
+TK-106,,Equipment,Crude Storage,Mechanical,Operating,Es Sider Terminal,Tank Farm,Storage,FICTIONAL SAMPLE DATA
+G-105,Diesel Generator (Pumping),Equipment,Transfer Pumping,Mechanical,Standby,Es Sider Terminal,Tank Farm,Pumping,FICTIONAL SAMPLE DATA
+M-105,Electric Motor (Production),Equipment,Crude Oil Production,Mechanical,Out of Service,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+VS-107,Pressure Vessel (Utilities),Equipment,Power and Utilities,Mechanical,Under Maintenance,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+G-106,Diesel Generator (Gathering),Equipment,Crude Oil Gathering,Mechanical,Out of Service,Waha Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+TK-107,Storage Tank (Separation),Equipment,Oil Gas Separation,Mechanical,Standby,Waha Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+VS-108,Pressure Vessel (Production),Equipment,Crude Oil Production,Mechanical,Operating,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+E-107,Shell and Tube Exchanger (Utilities),Equipment,Power and Utilities,Mechanical,Under Maintenance,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+K-109,,Equipment,Crude Oil Gathering,Mechanical,Standby,Samah Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+SEP-110,,Equipment,Oil Gas Separation,Mechanical,Under Maintenance,Samah Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+P-104,Transfer Pump (Production),Equipment,Crude Oil Production,Mechanical,Out of Service,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+f-102,Cartridge Filter (Utilities),Equipment,Power and Utilities,Mechanical,Out of Service,Jalo Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+E-108,Shell and Tube Exchanger (Gathering),Equipment,Crude Oil Gathering,Mechanical,Out of Service,Jalo Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+E-109,Shell and Tube Exchanger (Separation),Equipment,Oil Gas Separation,Mechanical,Standby,Jalo Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+CV-101,Control CV-101,Valve,Crude Oil Production,Piping,Closed,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+V-101,Ball V-101,Valve,Power and Utilities,Piping,Locked Open,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+PSV-101,Safety / Relief PSV-101,Valve,Crude Oil Gathering,Piping,Locked Open,Jalo Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+V-102,Globe V-102,Valve,Oil Gas Separation,Piping,Open,Faregh Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+V-103,Butterfly V-103,Valve,Crude Export,Piping,Closed,Es Sider Terminal,Export Terminal,Export,FICTIONAL SAMPLE DATA
+PRV-101,Ball PRV-101,Valve,Power and Utilities,Piping,Locked Open,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+V-105,Ball V-105,Valve,Crude Oil Gathering,Piping,Locked Open,Samah Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+V-106,Gate V-106,Valve,Oil Gas Separation,Piping,Locked Open,Jalo Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+PRV-101,Pressure-reducing PRV-101,Valve,Crude Oil Production,Piping,Locked Open,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+CV-102,Control CV-102,Valve,Custody Metering,Piping,Open,Es Sider Terminal,Export Terminal,Metering,FICTIONAL SAMPLE DATA
+PRV-102,Pressure-reducing PRV-102,Valve,Crude Oil Gathering,Piping,Open,Waha Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+V-107,Globe V-107,Valve,Oil Gas Separation,Piping,Open,Samah Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+V-108,Ball V-108,Valve,Crude Oil Production,Piping,Closed,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PSV-102,Safety / Relief PSV-102,Valve,Power and Utilities,Piping,Throttled,Dahra Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+V-109,Ball V-109,Valve,Crude Storage,Piping,Open,Es Sider Terminal,Tank Farm,Storage,FICTIONAL SAMPLE DATA
+CV-103,Control CV-103,Valve,Oil Gas Separation,Piping,Throttled,Waha Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+V-110,Check V-110,Valve,Crude Oil Production,Piping,Open,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PSV-103,Safety / Relief PSV-103,Valve,Power and Utilities,Piping,Locked Open,Faregh Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+V-111,Globe V-111,Valve,Crude Oil Gathering,Piping,Closed,Dahra Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+PSV-104,Safety / Relief PSV-104,Valve,Transfer Pumping,Piping,Throttled,Es Sider Terminal,Tank Farm,Pumping,FICTIONAL SAMPLE DATA
+V-112,Check V-112,Valve,Crude Oil Production,Piping,Throttled,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+V-113,Globe V-113,Valve,Power and Utilities,Piping,Closed,Jalo Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+CV-104,Control CV-104,Valve,Crude Oil Gathering,Piping,Locked Open,Faregh Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+V-114,Ball V-114,Valve,Oil Gas Separation,Piping,Open,Dahra Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+PRV-103,Pressure-reducing PRV-103,Valve,Crude Oil Production,Piping,Throttled,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PSV-105,Safety / Relief PSV-105,Valve,Power and Utilities,Piping,Open,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+V-115,Gate V-115,Valve,Crude Oil Gathering,Piping,Closed,Jalo Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+V-116,Ball V-116,Valve,Oil Gas Separation,Piping,Closed,Faregh Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+PSV-106,Safety / Relief PSV-106,Valve,Crude Export,Piping,Throttled,Es Sider Terminal,Export Terminal,Export,FICTIONAL SAMPLE DATA
+PSV-107,Safety / Relief PSV-107,Valve,Power and Utilities,Piping,Throttled,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+PRV-104,Pressure-reducing PRV-104,Valve,Crude Oil Gathering,Piping,Open,Samah Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+PSV-108,Safety / Relief PSV-108,Valve,Oil Gas Separation,Piping,Open,Jalo Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+V-117,Ball V-117,Valve,Crude Oil Production,Piping,Closed,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PSV-109,Safety / Relief PSV-109,Valve,Custody Metering,Piping,Closed,Es Sider Terminal,Export Terminal,Metering,FICTIONAL SAMPLE DATA
+PRV-105,Pressure-reducing PRV-105,Valve,Crude Oil Gathering,Piping,Throttled,Waha Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+V-118,Ball V-118,Valve,Oil Gas Separation,Piping,Locked Open,Samah Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+V-119,Gate V-119,Valve,Crude Oil Production,Piping,Open,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+V-120,Check V-120,Valve,Power and Utilities,Piping,Locked Open,Dahra Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+V-121,Globe V-121,Valve,Crude Storage,Piping,Closed,Es Sider Terminal,Tank Farm,Storage,FICTIONAL SAMPLE DATA
+V-122,Check V-122,Valve,Oil Gas Separation,Piping,Locked Open,Waha Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+V-123,Ball V-123,Valve,Crude Oil Production,Piping,Locked Open,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+V-124,Gate V-124,Valve,Power and Utilities,Piping,Throttled,Faregh Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+V-125,Butterfly V-125,Valve,Crude Oil Gathering,Piping,Throttled,Dahra Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+CV-105,Control CV-105,Valve,Transfer Pumping,Piping,Closed,Es Sider Terminal,Tank Farm,Pumping,FICTIONAL SAMPLE DATA
+V-126,Globe V-126,Valve,Crude Oil Production,Piping,Open,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+TI-101,Temperature Indicator TI-101,Instrument,Crude Oil Production,Instrumentation,Calibration Due,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PSH-101,Switch PSH-101,Instrument,Oil Gas Separation,Instrumentation,In Service,Samah Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+PI-101,Pressure Indicator PI-101,Instrument,Crude Oil Gathering,Instrumentation,Out of Service,Faregh Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+TT-101,Temperature Transmitter TT-101,Instrument,Custody Metering,Instrumentation,Calibration Due,Es Sider Terminal,Export Terminal,Metering,FICTIONAL SAMPLE DATA
+PSH-102,Switch PSH-102,Instrument,Crude Oil Production,Instrumentation,Out of Service,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PSH-103,Switch PSH-103,Instrument,Oil Gas Separation,Instrumentation,In Service,Jalo Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+FCV-101,Control Valve FCV-101,Instrument,Crude Oil Gathering,Instrumentation,Calibration Due,Dahra Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+FT-101,Flow Transmitter FT-101,Instrument,Power and Utilities,Instrumentation,In Service,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+TT-102,Temperature Transmitter TT-102,Instrument,Crude Oil Production,Instrumentation,Out of Service,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PSH-104,Switch PSH-104,Instrument,Oil Gas Separation,Instrumentation,Calibration Due,Faregh Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+PSH-105,Switch PSH-105,Instrument,Crude Storage,Instrumentation,Calibration Due,Es Sider Terminal,Tank Farm,Storage,FICTIONAL SAMPLE DATA
+TI-102,Temperature Indicator TI-102,Instrument,Power and Utilities,Instrumentation,Calibration Due,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+PT-101,Pressure Transmitter PT-101,Instrument,Crude Oil Production,Instrumentation,Calibration Due,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+FT-102,Flow Transmitter FT-102,Instrument,Oil Gas Separation,Instrumentation,In Service,Dahra Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+FT-103,Flow Transmitter FT-103,Instrument,Crude Oil Gathering,Instrumentation,Out of Service,Waha Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+TI-103,Temperature Indicator TI-103,Instrument,Power and Utilities,Instrumentation,Calibration Due,Jalo Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+FT-104,Flow Transmitter FT-104,Instrument,Crude Oil Production,Instrumentation,Out of Service,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PSH-106,Switch PSH-106,Instrument,Transfer Pumping,Instrumentation,Out of Service,Es Sider Terminal,Tank Farm,Pumping,FICTIONAL SAMPLE DATA
+TI-104,Temperature Indicator TI-104,Instrument,Crude Oil Gathering,Instrumentation,In Service,Samah Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+PT-102,Pressure Transmitter PT-102,Instrument,Power and Utilities,Instrumentation,Calibration Due,Faregh Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+FCV-102,Control Valve FCV-102,Instrument,Crude Export,Instrumentation,Out of Service,Es Sider Terminal,Export Terminal,Export,FICTIONAL SAMPLE DATA
+PSH-107,Switch PSH-107,Instrument,Oil Gas Separation,Instrumentation,Calibration Due,Waha Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+PSH-108,Switch PSH-108,Instrument,Crude Oil Gathering,Instrumentation,In Service,Jalo Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+PSH-109,Switch PSH-109,Instrument,Power and Utilities,Instrumentation,Calibration Due,Dahra Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+TI-105,Temperature Indicator TI-105,Instrument,Crude Oil Production,Instrumentation,In Service,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PI-102,Pressure Indicator PI-102,Instrument,Oil Gas Separation,Instrumentation,In Service,Samah Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+TI-106,Temperature Indicator TI-106,Instrument,Crude Oil Gathering,Instrumentation,In Service,Faregh Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+FT-105,Flow Transmitter FT-105,Instrument,Custody Metering,Instrumentation,Out of Service,Es Sider Terminal,Export Terminal,Metering,FICTIONAL SAMPLE DATA
+TI-107,Temperature Indicator TI-107,Instrument,Crude Oil Production,Instrumentation,Calibration Due,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+TT-103,Temperature Transmitter TT-103,Instrument,Oil Gas Separation,Instrumentation,Calibration Due,Jalo Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+PSH-110,Switch PSH-110,Instrument,Crude Oil Gathering,Instrumentation,Calibration Due,Dahra Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+TT-104,Temperature Transmitter TT-104,Instrument,Power and Utilities,Instrumentation,In Service,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+PSH-111,Switch PSH-111,Instrument,Crude Oil Production,Instrumentation,In Service,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+FT-106,Flow Transmitter FT-106,Instrument,Oil Gas Separation,Instrumentation,In Service,Faregh Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+FT-107,Flow Transmitter FT-107,Instrument,Crude Storage,Instrumentation,Out of Service,Es Sider Terminal,Tank Farm,Storage,FICTIONAL SAMPLE DATA
+LT-101,Level Transmitter LT-101,Instrument,Power and Utilities,Instrumentation,Out of Service,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+TT-105,Temperature Transmitter TT-105,Instrument,Crude Oil Production,Instrumentation,In Service,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PI-103,Pressure Indicator PI-103,Instrument,Oil Gas Separation,Instrumentation,Calibration Due,Dahra Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+FT-108,Flow Transmitter FT-108,Instrument,Crude Oil Gathering,Instrumentation,Calibration Due,Waha Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+TI-108,Temperature Indicator TI-108,Instrument,Power and Utilities,Instrumentation,In Service,Jalo Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+PT-103,Pressure Transmitter PT-103,Instrument,Crude Oil Production,Instrumentation,Calibration Due,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+FCV-103,Control Valve FCV-103,Instrument,Transfer Pumping,Instrumentation,Calibration Due,Es Sider Terminal,Tank Farm,Pumping,FICTIONAL SAMPLE DATA
+PI-104,Pressure Indicator PI-104,Instrument,Crude Oil Gathering,Instrumentation,In Service,Samah Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+FCV-104,Control Valve FCV-104,Instrument,Power and Utilities,Instrumentation,In Service,Faregh Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+PT-104,Pressure Transmitter PT-104,Instrument,Crude Export,Instrumentation,Out of Service,Es Sider Terminal,Export Terminal,Export,FICTIONAL SAMPLE DATA
+PSH-112,Switch PSH-112,Instrument,Oil Gas Separation,Instrumentation,In Service,Waha Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+TI-109,Temperature Indicator TI-109,Instrument,Crude Oil Gathering,Instrumentation,Out of Service,Jalo Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+FT-109,Flow Transmitter FT-109,Instrument,Power and Utilities,Instrumentation,In Service,Dahra Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+PSH-113,Switch PSH-113,Instrument,Crude Oil Production,Instrumentation,In Service,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+FT-110,Flow Transmitter FT-110,Instrument,Oil Gas Separation,Instrumentation,Out of Service,Samah Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+FCV-105,Control Valve FCV-105,Instrument,Crude Oil Gathering,Instrumentation,Out of Service,Faregh Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+TI-110,Temperature Indicator TI-110,Instrument,Custody Metering,Instrumentation,Calibration Due,Es Sider Terminal,Export Terminal,Metering,FICTIONAL SAMPLE DATA
+PSH-114,Switch PSH-114,Instrument,Crude Oil Production,Instrumentation,In Service,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+TT-106,Temperature Transmitter TT-106,Instrument,Oil Gas Separation,Instrumentation,In Service,Jalo Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+LT-102,Level Transmitter LT-102,Instrument,Crude Oil Gathering,Instrumentation,In Service,Dahra Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+PI-105,Pressure Indicator PI-105,Instrument,Power and Utilities,Instrumentation,Calibration Due,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+PSH-115,Switch PSH-115,Instrument,Crude Oil Production,Instrumentation,In Service,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+FCV-106,Control Valve FCV-106,Instrument,Oil Gas Separation,Instrumentation,Calibration Due,Faregh Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+TI-111,Temperature Indicator TI-111,Instrument,Crude Storage,Instrumentation,Out of Service,Es Sider Terminal,Tank Farm,Storage,FICTIONAL SAMPLE DATA
+PT-105,Pressure Transmitter PT-105,Instrument,Power and Utilities,Instrumentation,Out of Service,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA

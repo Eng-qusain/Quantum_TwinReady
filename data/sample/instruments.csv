@@ -1,0 +1,61 @@
+instrument_tag,instrument_type,measurement_service,unit,range_min,range_max,associated_equipment_tag,associated_line_tag,pid_reference,datasheet_reference,instrument_status,field,facility,area,data_label
+TI-101,Temperature Indicator,Temperature,degC,0.0,200.0,M-105,L-127,DEMO-WAH-PID-001,DEMO-IDS-TI-101,Calibration Due,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PSH-101,Switch,Pressure Protection,bar,0.0,100.0,SEP-101,L-155,DEMO-SAM-PID-008,DEMO-IDS-PSH-101,In Service,Samah Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+PI-101,Pressure Indicator,Pressure,bar,0.0,100.0,K-104,L-138,DEMO-FAR-PID-015,DEMO-IDS-PI-101,Out of Service,Faregh Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+TT-101,Temperature Transmitter,Temperature,degC,0.0,200.0,TK-105,L-147,DEMO-ESD-PID-022,DEMO-IDS-TT-101,Calibration Due,Es Sider Terminal,Export Terminal,Metering,FICTIONAL SAMPLE DATA
+PSH-102,Switch,Pressure Protection,bar,0.0,100.0,G-104,L-107,DEMO-SAM-PID-005,DEMO-IDS-PSH-102,Out of Service,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PSH-103,Switch,Pressure Protection,,0.0,100.0,E-109,L-133,DEMO-JAL-PID-012,DEMO-IDS-PSH-103,In Service,Jalo Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+FCV-101,Control Valve,Flow Control,%,0.0,100.0,SEP-104,L-143,DEMO-DAH-PID-019,DEMO-IDS-FCV-101,Calibration Due,Dahra Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+FT-101,Flow Transmitter,Flow,m3/h,0.0,1000.0,E-105,L-126,DEMO-WAH-PID-002,DEMO-IDS-FT-101,In Service,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+TT-102,Temperature Transmitter,Temperature,degC,0.0,200.0,P-104,L-133,DEMO-JAL-PID-009,DEMO-IDS-TT-102,Out of Service,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PSH-104,Switch,Pressure Protection,bar,0.0,200.0,TK-104,L-115,DEMO-XXX-PID-998,DEMO-IDS-PSH-104,Calibration Due,Faregh Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+PSH-105,Switch,Pressure Protection,bar,0.0,100.0,TK-106,L-121,DEMO-ESD-PID-023,DEMO-IDS-PSH-105,Calibration Due,Es Sider Terminal,Tank Farm,Storage,FICTIONAL SAMPLE DATA
+TI-102,Temperature Indicator,Temperature,degC,0.0,400.0,SEP-106,L-129,DEMO-SAM-PID-006,DEMO-IDS-TI-102,Calibration Due,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+PT-101,Pressure Transmitter,Pressure,bar,0.0,50.0,VS-105,L-138,DEMO-FAR-PID-013,DEMO-IDS-PT-101,Calibration Due,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+FT-102,Flow Transmitter,Flow,m3/h,0.0,250.0,VS-104,L-144,DEMO-XXX-PID-998,DEMO-IDS-FT-102,In Service,Dahra Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+FT-103,Flow Transmitter,Flow,m3/h,0.0,250.0,VS-101,L-151,DEMO-WAH-PID-003,DEMO-IDS-FT-103,Out of Service,Waha Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+TI-103,Temperature Indicator,Temperature,degC,0.0,200.0,F-102,L-109,DEMO-JAL-PID-010,DEMO-IDS-TI-103,Calibration Due,Jalo Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+FT-104,Flow Transmitter,Flow,m3/h,0.0,1000.0,VS-106,L-142,DEMO-DAH-PID-017,DEMO-IDS-FT-104,Out of Service,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PSH-106,Switch,Pressure Protection,bar,0.0,50.0,E-104,L-146,DEMO-ESD-PID-024,DEMO-IDS-PSH-106,Out of Service,Es Sider Terminal,Tank Farm,Pumping,FICTIONAL SAMPLE DATA
+TI-104,Temperature Indicator,Temperature,degC,0.0,400.0,P-102,L-108,DEMO-SAM-PID-007,DEMO-IDS-TI-104,In Service,Samah Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+PT-102,Pressure Transmitter,Pressure,,0.0,200.0,VS-102,L-140,DEMO-FAR-PID-014,DEMO-IDS-PT-102,Calibration Due,Faregh Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+FCV-102,Control Valve,Flow Control,%,110.0,100.0,K-105,L-145,DEMO-ESD-PID-021,DEMO-IDS-FCV-102,Out of Service,Es Sider Terminal,Export Terminal,Export,FICTIONAL SAMPLE DATA
+PSH-107,Switch,Pressure Protection,bar,0.0,50.0,TK-107,L-125,DEMO-WAH-PID-004,DEMO-IDS-PSH-107,Calibration Due,Waha Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+PSH-108,Switch,Pressure Protection,bar,0.0,50.0,E-102,L-111,DEMO-JAL-PID-011,DEMO-IDS-PSH-108,In Service,Jalo Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+PSH-109,Switch,Pressure Protection,bar,0.0,50.0,P-103,L-118,DEMO-DAH-PID-018,DEMO-IDS-PSH-109,Calibration Due,Dahra Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+TI-105,Temperature Indicator,Temperature,degC,0.0,400.0,F-101,L-152,DEMO-WAH-PID-001,DEMO-IDS-TI-105,In Service,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PI-102,Pressure Indicator,Pressure,bar,0.0,100.0,SEP-101,L-155,DEMO-SAM-PID-008,DEMO-IDS-PI-102,In Service,Samah Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+TI-106,Temperature Indicator,Temperature,degC,0.0,400.0,K-104,L-114,DEMO-FAR-PID-015,DEMO-IDS-TI-106,In Service,Faregh Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+FT-105,Flow Transmitter,Flow,m3/h,0.0,250.0,TK-105,L-121,DEMO-ESD-PID-022,DEMO-IDS-FT-105,Out of Service,Es Sider Terminal,Export Terminal,Metering,FICTIONAL SAMPLE DATA
+TI-107,Temperature Indicator,Temperature,degC,0.0,200.0,VS-108,L-107,DEMO-SAM-PID-005,DEMO-IDS-TI-107,Calibration Due,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+TT-103,Temperature Transmitter,Temperature,degC,0.0,100.0,M-103,L-135,DEMO-JAL-PID-012,DEMO-IDS-TT-103,Calibration Due,Jalo Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+PSH-110,Switch,Pressure Protection,bar,0.0,200.0,SEP-109,L-143,DEMO-DAH-PID-019,DEMO-IDS-PSH-110,Calibration Due,Dahra Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+TT-104,Temperature Transmitter,Temperature,degC,0.0,100.0,E-105,L-151,DEMO-WAH-PID-002,DEMO-IDS-TT-104,In Service,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+PSH-111,Switch,Pressure Protection,,0.0,100.0,P-104,L-134,DEMO-JAL-PID-009,DEMO-IDS-PSH-111,In Service,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+FT-106,Flow Transmitter,Flow,m3/h,0.0,250.0,TK-104,L-113,DEMO-FAR-PID-016,DEMO-IDS-FT-106,In Service,Faregh Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+FT-107,Flow Transmitter,Flow,m3/h,510.0,500.0,TK-101,L-123,DEMO-ESD-PID-023,DEMO-IDS-FT-107,Out of Service,Es Sider Terminal,Tank Farm,Storage,FICTIONAL SAMPLE DATA
+LT-101,Level Transmitter,Level,%,0.0,100.0,SEP-106,L-153,DEMO-SAM-PID-006,DEMO-IDS-LT-101,Out of Service,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+TT-105,Temperature Transmitter,Temperature,degC,0.0,200.0,K-103,L-137,DEMO-FAR-PID-013,DEMO-IDS-TT-105,In Service,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+PI-103,Pressure Indicator,Pressure,bar,0.0,200.0,VS-104,L-119,DEMO-DAH-PID-020,DEMO-IDS-PI-103,Calibration Due,Dahra Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+FT-108,Flow Transmitter,Flow,m3/h,0.0,250.0,G-106,L-150,DEMO-WAH-PID-003,DEMO-IDS-FT-108,Calibration Due,Waha Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+TI-108,Temperature Indicator,Temperature,degC,0.0,400.0,M-102,L-109,DEMO-JAL-PID-010,DEMO-IDS-TI-108,In Service,Jalo Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+PT-103,Pressure Transmitter,Pressure,bar,0.0,200.0,VS-106,L-120,DEMO-DAH-PID-017,DEMO-IDS-PT-103,Calibration Due,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+FCV-103,Control Valve,Flow Control,%,0.0,100.0,E-104,L-148,DEMO-ESD-PID-024,DEMO-IDS-FCV-103,Calibration Due,Es Sider Terminal,Tank Farm,Pumping,FICTIONAL SAMPLE DATA
+PI-104,Pressure Indicator,Pressure,bar,0.0,200.0,P-102,L-132,DEMO-SAM-PID-007,DEMO-IDS-PI-104,In Service,Samah Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+FCV-104,Control Valve,Flow Control,%,0.0,100.0,TK-102,L-140,DEMO-FAR-PID-014,DEMO-IDS-FCV-104,In Service,Faregh Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+PT-104,Pressure Transmitter,Pressure,bar,0.0,50.0,M-104,L-147,DEMO-ESD-PID-021,DEMO-IDS-PT-104,Out of Service,Es Sider Terminal,Export Terminal,Export,FICTIONAL SAMPLE DATA
+PSH-112,Switch,Pressure Protection,bar,0.0,50.0,SEP-105,L-150,DEMO-WAH-PID-004,DEMO-IDS-PSH-112,In Service,Waha Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+TI-109,Temperature Indicator,Temperature,degC,0.0,400.0,K-108,L-134,DEMO-JAL-PID-011,DEMO-IDS-TI-109,Out of Service,Jalo Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+FT-109,Flow Transmitter,Flow,m3/h,0.0,500.0,E-103,L-142,DEMO-DAH-PID-018,DEMO-IDS-FT-109,In Service,Dahra Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+PSH-113,Switch,Pressure Protection,bar,0.0,50.0,F-101,L-128,DEMO-WAH-PID-001,DEMO-IDS-PSH-113,In Service,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+FT-110,Flow Transmitter,Flow,m3/h,0.0,250.0,SEP-101,L-129,DEMO-SAM-PID-008,DEMO-IDS-FT-110,Out of Service,Samah Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+FCV-105,Control Valve,Flow Control,%,0.0,100.0,K-104,L-115,DEMO-FAR-PID-015,DEMO-IDS-FCV-105,Out of Service,Faregh Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+TI-110,Temperature Indicator,Temperature,degC,0.0,100.0,P-101,L-148,DEMO-XXX-PID-998,DEMO-IDS-TI-110,Calibration Due,Es Sider Terminal,Export Terminal,Metering,FICTIONAL SAMPLE DATA
+PSH-114,Switch,Pressure Protection,bar,0.0,100.0,G-104,L-132,DEMO-SAM-PID-005,DEMO-IDS-PSH-114,In Service,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+TT-106,Temperature Transmitter,Temperature,degC,0.0,200.0,E-109,L-136,DEMO-JAL-PID-012,DEMO-IDS-TT-106,In Service,Jalo Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+LT-102,Level Transmitter,Level,%,0.0,100.0,SEP-109,L-117,DEMO-DAH-PID-019,DEMO-IDS-LT-102,In Service,Dahra Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+PI-105,Pressure Indicator,Pressure,bar,0.0,100.0,VS-107,L-151,DEMO-WAH-PID-002,DEMO-IDS-PI-105,Calibration Due,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+PSH-115,Switch,Pressure Protection,bar,0.0,100.0,P-104,L-109,DEMO-JAL-PID-009,DEMO-IDS-PSH-115,In Service,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+FCV-106,Control Valve,Flow Control,%,0.0,100.0,VS-103,L-137,DEMO-FAR-PID-016,DEMO-IDS-FCV-106,Calibration Due,Faregh Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+TI-111,Temperature Indicator,Temperature,,0.0,200.0,TK-106,L-121,DEMO-ESD-PID-023,DEMO-IDS-TI-111,Out of Service,Es Sider Terminal,Tank Farm,Storage,FICTIONAL SAMPLE DATA
+PT-105,Pressure Transmitter,Pressure,bar,0.0,200.0,E-107,L-108,DEMO-SAM-PID-006,DEMO-IDS-PT-105,Out of Service,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA

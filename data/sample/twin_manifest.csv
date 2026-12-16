@@ -1,0 +1,22 @@
+record_key,model_object_id,defect_type,expected_check,detail
+TI-104,M3D-0111,wrong_object_type,RDY-B04,object type Instrument -> Equipment
+V-106,M3D-0059,wrong_object_type,RDY-B04,object type Valve -> Instrument
+FCV-104,M3D-0132,wrong_object_type,RDY-B04,object type Instrument -> Equipment
+V-110,M3D-0068,wrong_location,RDY-B05,location Jalo Field / Production Station -> Waha Field / Gathering Station
+TI-102,M3D-0105,wrong_location,RDY-B05,location Samah Field / Production Station -> Waha Field / Gathering Station
+VS-102,M3D-0011,conflicting_3d_reference,RDY-B06,register points at M3D-0001
+TK-103,M3D-0032,conflicting_3d_reference,RDY-B06,register points at M3D-0001
+FT-104,M3D-0109,missing_document_link,RDY-W01,associated document blank
+V-118,M3D-0085,missing_document_link,RDY-W01,associated document blank
+TI-111,M3D-0146,missing_document_link,RDY-W01,associated document blank
+V-122,M3D-0089,missing_document_link,RDY-W01,associated document blank
+V-123,M3D-0090,unknown_document_link,RDY-W02,document not in register
+V-111,M3D-0070,unknown_document_link,RDY-W02,document not in register
+CV-105,M3D-0093,unknown_document_link,RDY-W02,document not in register
+PI-102,M3D-0118,discipline_differs,RDY-W07,model discipline Electrical
+PSH-111,M3D-0124,discipline_differs,RDY-W07,model discipline Electrical
+M-101,M3D-0004,register_missing_3d_reference,RDY-W08,equipment model_3d_reference blank
+G-105,M3D-0040,register_missing_3d_reference,RDY-W08,equipment model_3d_reference blank
+TI-101,M3D-0095,never_validated,RDY-N01,"Draft, no validation date"
+TI-105,M3D-0117,never_validated,RDY-N01,"Draft, no validation date"
+PRV-102,M3D-0062,never_validated,RDY-N01,"Draft, no validation date"

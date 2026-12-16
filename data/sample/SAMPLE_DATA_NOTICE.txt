@@ -1,0 +1,3 @@
+FICTIONAL SAMPLE DATA
+All records are invented for demonstration. Not Waha Oil Company data.
+defect_manifest.csv lists the deliberately injected data-quality problems.

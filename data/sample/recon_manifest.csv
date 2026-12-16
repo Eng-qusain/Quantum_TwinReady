@@ -1,0 +1,80 @@
+comparison,record_key,expected_exception,attribute,origin,detail
+Equipment Register vs Equipment Datasheets,G-104,Conflicting pressure rating,design_pressure,injected source discrepancy,datasheet pressure x1.5
+Equipment Register vs Equipment Datasheets,M-102,Conflicting pressure rating,design_pressure,injected source discrepancy,datasheet pressure x1.5
+Equipment Register vs Equipment Datasheets,TK-101,Conflicting pressure rating,design_pressure,injected source discrepancy,datasheet pressure x1.5
+Equipment Register vs Equipment Datasheets,VS-101,Conflicting pressure rating,design_pressure,injected source discrepancy,datasheet pressure x1.5
+Equipment Register vs Equipment Datasheets,P-101,Conflicting unit,pressure_unit,injected source discrepancy,datasheet unit changed to psi
+Equipment Register vs Equipment Datasheets,K-105,Conflicting unit,pressure_unit,injected source discrepancy,datasheet unit changed to psi
+Equipment Register vs Equipment Datasheets,E-109,Conflicting unit,pressure_unit,injected source discrepancy,datasheet unit changed to psi
+Equipment Register vs Equipment Datasheets,E-104,Different equipment type,equipment_type,injected source discrepancy,datasheet type changed
+Equipment Register vs Equipment Datasheets,M-105,Different equipment type,equipment_type,injected source discrepancy,datasheet type changed
+Equipment Register vs Equipment Datasheets,E-102,Different equipment type,equipment_type,injected source discrepancy,datasheet type changed
+Equipment Register vs Equipment Datasheets,G-105,Conflicting description,equipment_name,injected source discrepancy,datasheet description changed
+Equipment Register vs Equipment Datasheets,TK-104,Conflicting description,equipment_name,injected source discrepancy,datasheet description changed
+Equipment Register vs Equipment Datasheets,VS-106,Conflicting description,equipment_name,injected source discrepancy,datasheet description changed
+Equipment Register vs Equipment Datasheets,G-106,Conflicting temperature rating,design_temperature,injected source discrepancy,datasheet temperature +25
+Equipment Register vs Equipment Datasheets,VS-105,Conflicting temperature rating,design_temperature,injected source discrepancy,datasheet temperature +25
+Equipment Register vs Equipment Datasheets,SEP-106,Incorrect revision reference,document_revision,injected source discrepancy,datasheet cites revision X
+Equipment Register vs Equipment Datasheets,TK-102,Incorrect revision reference,document_revision,injected source discrepancy,datasheet cites revision X
+Equipment Register vs Equipment Datasheets,E-108,Incorrect revision reference,document_revision,injected source discrepancy,datasheet cites revision X
+Pipeline Register vs Line List,L-102,Conflicting attribute,nominal_diameter_in,injected source discrepancy,line list diameter +2 in
+Pipeline Register vs Line List,L-122,Conflicting attribute,nominal_diameter_in,injected source discrepancy,line list diameter +2 in
+Pipeline Register vs Line List,L-142,Conflicting attribute,nominal_diameter_in,injected source discrepancy,line list diameter +2 in
+Pipeline Register vs Line List,L-136,Conflicting attribute,pipe_material,injected source discrepancy,line list material changed
+Pipeline Register vs Line List,L-126,Conflicting attribute,pipe_material,injected source discrepancy,line list material changed
+Pipeline Register vs Line List,L-152,Conflicting pressure rating,design_pressure,injected source discrepancy,line list pressure +30
+Pipeline Register vs Line List,L-108,Conflicting pressure rating,design_pressure,injected source discrepancy,line list pressure +30
+Equipment Register vs P&ID,K-101,Unmatched TAG,pid_reference,injected source discrepancy,TAG removed from P&ID tag list
+Equipment Register vs P&ID,E-107,Unmatched TAG,pid_reference,injected source discrepancy,TAG removed from P&ID tag list
+Equipment Register vs P&ID,P-102,Unmatched TAG,pid_reference,injected source discrepancy,TAG removed from P&ID tag list
+Equipment Register vs P&ID,SEP-105,Unmatched TAG,pid_reference,injected source discrepancy,TAG removed from P&ID tag list
+Equipment Register vs P&ID,P-880,Missing record,tag,injected source discrepancy,TAG on P&ID but absent from register
+Equipment Register vs P&ID,K-881,Missing record,tag,injected source discrepancy,TAG on P&ID but absent from register
+Equipment Register vs P&ID,TK-882,Missing record,tag,injected source discrepancy,TAG on P&ID but absent from register
+Instrument Index vs P&ID,PT-103,Unmatched TAG,pid_reference,injected source discrepancy,TAG removed from P&ID tag list
+Instrument Index vs P&ID,TT-103,Unmatched TAG,pid_reference,injected source discrepancy,TAG removed from P&ID tag list
+Instrument Index vs P&ID,TT-106,Unmatched TAG,pid_reference,injected source discrepancy,TAG removed from P&ID tag list
+Instrument Index vs P&ID,TI-106,Different equipment type,instrument_type,injected source discrepancy,P&ID type changed
+Instrument Index vs P&ID,LT-101,Different equipment type,instrument_type,injected source discrepancy,P&ID type changed
+Instrument Index vs P&ID,FCV-103,Different equipment type,instrument_type,injected source discrepancy,P&ID type changed
+Instrument Index vs P&ID,TI-104,Incorrect document reference,pid_reference,injected source discrepancy,TAG listed on a different P&ID
+Instrument Index vs P&ID,PSH-112,Incorrect document reference,pid_reference,injected source discrepancy,TAG listed on a different P&ID
+Instrument Index vs P&ID,PT-890,Missing record,tag,injected source discrepancy,TAG on P&ID but absent from instrument register
+Instrument Index vs P&ID,TT-891,Missing record,tag,injected source discrepancy,TAG on P&ID but absent from instrument register
+Equipment Register vs Equipment Datasheets,SEP-109,Duplicate TAG (ambiguous match),tag,register defect,duplicated TAG in the register
+Asset Register vs Detailed Registers,SEP-109,Duplicate TAG (ambiguous match),tag,register defect,duplicated TAG in the register
+Equipment Register vs Equipment Datasheets,E-101,Duplicate TAG (ambiguous match),tag,register defect,duplicated TAG in the register
+Asset Register vs Detailed Registers,E-101,Duplicate TAG (ambiguous match),tag,register defect,duplicated TAG in the register
+Equipment Register vs Equipment Datasheets,SEP-103,Duplicate TAG (ambiguous match),tag,register defect,duplicated TAG in the register
+Asset Register vs Detailed Registers,SEP-103,Duplicate TAG (ambiguous match),tag,register defect,duplicated TAG in the register
+Equipment Register vs Equipment Datasheets,M-103,Missing value,equipment_name,register defect,"register description blank, datasheet has one"
+Equipment Register vs Equipment Datasheets,TK-103,Missing value,equipment_name,register defect,"register description blank, datasheet has one"
+Equipment Register vs Equipment Datasheets,SEP-110,Missing value,equipment_name,register defect,"register description blank, datasheet has one"
+Equipment Register vs Equipment Datasheets,TK-106,Missing value,equipment_name,register defect,"register description blank, datasheet has one"
+Equipment Register vs Equipment Datasheets,K-109,Missing value,equipment_name,register defect,"register description blank, datasheet has one"
+Equipment Register vs P&ID,VS-104,Incorrect document reference,pid_reference,register defect,register P&ID reference does not exist
+Equipment Register vs P&ID,VS-102,Incorrect document reference,pid_reference,register defect,register P&ID reference does not exist
+Equipment Register vs P&ID,SEP-108,Incorrect document reference,pid_reference,register defect,register P&ID reference does not exist
+Equipment Register vs P&ID,VS-108,Incorrect document reference,pid_reference,register defect,register P&ID reference does not exist
+Equipment Register vs Equipment Datasheets,K-107,Missing document reference,datasheet_reference,register defect,register has no datasheet link although a datasheet exists
+Equipment Register vs Equipment Datasheets,K-103,Missing document reference,datasheet_reference,register defect,register has no datasheet link although a datasheet exists
+Equipment Register vs Equipment Datasheets,E-105,Missing document reference,datasheet_reference,register defect,register has no datasheet link although a datasheet exists
+Equipment Register vs Equipment Datasheets,TK-107,Missing document reference,datasheet_reference,register defect,register has no datasheet link although a datasheet exists
+Equipment Register vs Equipment Datasheets,G-102,Missing document reference,datasheet_reference,register defect,register has no datasheet link although a datasheet exists
+Equipment Register vs Equipment Datasheets,f-102,TAG spelling differs,tag,register defect,was F-102 (lower case)
+Equipment Register vs Equipment Datasheets,SEP107,TAG spelling differs,tag,register defect,was SEP-107 (missing hyphen)
+Equipment Register vs Equipment Datasheets,SEP_101,TAG spelling differs,tag,register defect,was SEP-101 (underscore separator)
+Asset Register vs 3D Model Objects,ZZ-900,Unmatched TAG,equipment_tag,register defect,3D object TAG not in asset register
+Asset Register vs 3D Model Objects,ZZ-901,Unmatched TAG,equipment_tag,register defect,3D object TAG not in asset register
+Asset Register vs 3D Model Objects,ZZ-902,Unmatched TAG,equipment_tag,register defect,3D object TAG not in asset register
+Asset Register vs 3D Model Objects,ZZ-903,Unmatched TAG,equipment_tag,register defect,3D object TAG not in asset register
+Asset Register vs 3D Model Objects,ZZ-904,Unmatched TAG,equipment_tag,register defect,3D object TAG not in asset register
+Asset Register vs 3D Model Objects,TI-104,Different equipment type,category,register defect,object type Instrument -> Equipment
+Asset Register vs 3D Model Objects,V-106,Different equipment type,category,register defect,object type Valve -> Instrument
+Asset Register vs 3D Model Objects,FCV-104,Different equipment type,category,register defect,object type Instrument -> Equipment
+Asset Register vs 3D Model Objects,V-110,Conflicting location,field,register defect,location Jalo Field / Production Station -> Waha Field / Gathering Station
+Asset Register vs 3D Model Objects,V-110,Conflicting location,facility,register defect,location Jalo Field / Production Station -> Waha Field / Gathering Station
+Asset Register vs 3D Model Objects,TI-102,Conflicting location,field,register defect,location Samah Field / Production Station -> Waha Field / Gathering Station
+Asset Register vs 3D Model Objects,TI-102,Conflicting location,facility,register defect,location Samah Field / Production Station -> Waha Field / Gathering Station
+Asset Register vs 3D Model Objects,VS-102,Conflicting 3D reference,model_3d_reference,register defect,register points at M3D-0001
+Asset Register vs 3D Model Objects,TK-103,Conflicting 3D reference,model_3d_reference,register defect,register points at M3D-0001

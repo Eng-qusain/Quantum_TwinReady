@@ -1,0 +1,25 @@
+field_code,field,field_type,facility,area
+WAH,Waha Field,Oilfield,Production Station,Production
+WAH,Waha Field,Oilfield,Production Station,Utilities
+WAH,Waha Field,Oilfield,Gathering Station,Gathering
+WAH,Waha Field,Oilfield,Gathering Station,Separation
+SAM,Samah Field,Oilfield,Production Station,Production
+SAM,Samah Field,Oilfield,Production Station,Utilities
+SAM,Samah Field,Oilfield,Gathering Station,Gathering
+SAM,Samah Field,Oilfield,Gathering Station,Separation
+JAL,Jalo Field,Oilfield,Production Station,Production
+JAL,Jalo Field,Oilfield,Production Station,Utilities
+JAL,Jalo Field,Oilfield,Gathering Station,Gathering
+JAL,Jalo Field,Oilfield,Gathering Station,Separation
+FAR,Faregh Field,Oilfield,Production Station,Production
+FAR,Faregh Field,Oilfield,Production Station,Utilities
+FAR,Faregh Field,Oilfield,Gathering Station,Gathering
+FAR,Faregh Field,Oilfield,Gathering Station,Separation
+DAH,Dahra Field,Oilfield,Production Station,Production
+DAH,Dahra Field,Oilfield,Production Station,Utilities
+DAH,Dahra Field,Oilfield,Gathering Station,Gathering
+DAH,Dahra Field,Oilfield,Gathering Station,Separation
+ESD,Es Sider Terminal,Terminal,Export Terminal,Export
+ESD,Es Sider Terminal,Terminal,Export Terminal,Metering
+ESD,Es Sider Terminal,Terminal,Tank Farm,Storage
+ESD,Es Sider Terminal,Terminal,Tank Farm,Pumping

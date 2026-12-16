@@ -1,0 +1,49 @@
+dataset,record_key,defect_type,expected_rule,detail
+equipment,SEP-109,duplicate_tag,TAG-002,P-103 replaced by duplicate of SEP-109
+equipment,E-101,duplicate_tag,TAG-002,K-102 replaced by duplicate of E-101
+equipment,SEP-103,duplicate_tag,TAG-002,VS-103 replaced by duplicate of SEP-103
+equipment,M-103,missing_description,TAG-009,equipment_name blank
+equipment,TK-103,missing_description,TAG-009,equipment_name blank
+equipment,SEP-110,missing_description,TAG-009,equipment_name blank
+equipment,TK-106,missing_description,TAG-009,equipment_name blank
+equipment,K-109,missing_description,TAG-009,equipment_name blank
+equipment,SEP-104,missing_unit,ATT-001,pressure_unit blank
+equipment,VS-107,missing_unit,ATT-001,pressure_unit blank
+equipment,M-104,invalid_pressure,ATT-002,operating pressure exceeds design pressure
+equipment,G-101,invalid_pressure,ATT-002,operating pressure exceeds design pressure
+equipment,SEP-109,invalid_pressure,ATT-002,operating pressure exceeds design pressure
+equipment,VS-104,incorrect_reference,REF-001,P&ID reference does not exist
+equipment,VS-102,incorrect_reference,REF-001,P&ID reference does not exist
+equipment,SEP-108,incorrect_reference,REF-001,P&ID reference does not exist
+equipment,VS-108,incorrect_reference,REF-001,P&ID reference does not exist
+equipment,K-107,missing_document_link,REF-002,datasheet reference blank
+equipment,K-103,missing_document_link,REF-002,datasheet reference blank
+equipment,E-105,missing_document_link,REF-002,datasheet reference blank
+equipment,TK-107,missing_document_link,REF-002,datasheet reference blank
+equipment,G-102,missing_document_link,REF-002,datasheet reference blank
+equipment,f-102,inconsistent_naming,TAG-007,was F-102 (lower case)
+equipment,SEP107,inconsistent_naming,TAG-007,was SEP-107 (missing hyphen)
+equipment, F-101,inconsistent_naming,TAG-004,was F-101 (leading space)
+equipment,SEP_101,inconsistent_naming,TAG-003,was SEP-101 (underscore separator)
+pipelines,L-106,invalid_pressure,ATT-002,negative design pressure
+pipelines,L-141,invalid_pressure,ATT-002,negative design pressure
+valves,PRV-105,missing_document_link,REF-002,datasheet reference blank
+valves,V-122,missing_document_link,REF-002,datasheet reference blank
+valves,CV-102,missing_document_link,REF-002,datasheet reference blank
+valves,PSV-103,invalid_pressure,ATT-002,negative pressure rating
+valves,PRV-101,duplicate_tag,TAG-002,V-104 replaced by duplicate
+instruments,PT-102,missing_unit,ATT-001,unit blank
+instruments,PSH-103,missing_unit,ATT-001,unit blank
+instruments,PSH-111,missing_unit,ATT-001,unit blank
+instruments,TI-111,missing_unit,ATT-001,unit blank
+instruments,FT-102,incorrect_reference,REF-001,P&ID reference does not exist
+instruments,TI-110,incorrect_reference,REF-001,P&ID reference does not exist
+instruments,PSH-104,incorrect_reference,REF-001,P&ID reference does not exist
+instruments,FT-107,invalid_range,ATT-003,range min above max
+instruments,FCV-102,invalid_range,ATT-003,range min above max
+model_objects,ZZ-900,unmatched_model_object,TWN-002,model object M3D-0148: TAG ZZ-900 not in asset register
+model_objects,ZZ-901,unmatched_model_object,TWN-002,model object M3D-0149: TAG ZZ-901 not in asset register
+model_objects,ZZ-902,unmatched_model_object,TWN-002,model object M3D-0150: TAG ZZ-902 not in asset register
+model_objects,ZZ-903,unmatched_model_object,TWN-002,model object M3D-0151: TAG ZZ-903 not in asset register
+model_objects,ZZ-904,unmatched_model_object,TWN-002,model object M3D-0152: TAG ZZ-904 not in asset register
+model_objects,M3D-0001,duplicate_model_id,TWN-003,model id reused

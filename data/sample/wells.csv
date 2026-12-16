@@ -1,0 +1,33 @@
+well_tag,well_name,well_type,well_status,wellhead_equipment,completion_reference,service,associated_flowline,associated_station,latitude,longitude,field,facility,area,data_label
+WH-001,WAH-01,Gas Producer,Under Workover,Wellhead Assembly,DEMO-CMP-001,Production,L-104,Production Station,28.60664,19.67981,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-002,SAM-01,Water Injector,Suspended,Wellhead Assembly,DEMO-CMP-002,Injection,L-153,Production Station,29.02051,19.14345,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-003,JAL-01,Oil Producer,Under Workover,Wellhead Assembly,DEMO-CMP-003,Production,L-133,Production Station,28.90694,21.38665,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-004,FAR-01,Gas Producer,Producing,Wellhead Assembly,DEMO-CMP-004,Production,L-116,Production Station,28.04251,19.02914,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-005,DAH-01,Oil Producer,Producing,Wellhead Assembly,DEMO-CMP-005,Production,L-142,Production Station,29.22307,17.78778,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-006,WAH-02,Water Injector,Shut-in,Wellhead Assembly,DEMO-CMP-006,Injection,L-102,Production Station,28.59895,19.81626,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-007,SAM-02,Water Injector,Shut-in,Wellhead Assembly,DEMO-CMP-007,Injection,L-108,Production Station,28.84857,18.99427,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-008,JAL-02,Water Injector,Producing,Wellhead Assembly,DEMO-CMP-008,Injection,L-133,Production Station,29.10752,21.39341,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-009,FAR-02,Oil Producer,Suspended,Wellhead Assembly,DEMO-CMP-009,Production,L-115,Production Station,27.88298,19.10993,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-010,DAH-02,Oil Producer,Producing,Wellhead Assembly,DEMO-CMP-010,Production,L-142,Production Station,29.387,17.82138,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-011,WAH-03,Gas Producer,Producing,Wellhead Assembly,DEMO-CMP-011,Production,L-103,Production Station,28.42961,19.68803,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-012,SAM-03,Gas Producer,Producing,Wellhead Assembly,DEMO-CMP-012,Production,L-106,Production Station,28.89287,19.18341,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-013,JAL-03,Water Injector,Producing,Wellhead Assembly,DEMO-CMP-013,Injection,L-136,Production Station,29.00115,21.63362,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-014,FAR-03,Oil Producer,Suspended,Wellhead Assembly,DEMO-CMP-014,Production,L-140,Production Station,28.043,18.85935,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-015,DAH-03,Gas Producer,Under Workover,Wellhead Assembly,DEMO-CMP-015,Production,L-143,Production Station,29.35583,17.89708,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-016,WAH-04,Gas Producer,Producing,Wellhead Assembly,DEMO-CMP-016,Production,L-102,Production Station,28.44663,19.6945,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-017,SAM-04,Oil Producer,Suspended,Wellhead Assembly,DEMO-CMP-017,Production,L-154,Production Station,28.93992,19.11451,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-018,JAL-04,Gas Producer,Under Workover,Wellhead Assembly,DEMO-CMP-018,Production,L-133,Production Station,28.98611,21.53163,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-019,FAR-04,Oil Producer,Producing,Wellhead Assembly,DEMO-CMP-019,Production,L-116,Production Station,27.97902,19.11643,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-020,DAH-04,Gas Producer,Suspended,Wellhead Assembly,DEMO-CMP-020,Production,L-144,Production Station,29.26962,17.96888,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-021,WAH-05,Gas Producer,Under Workover,Wellhead Assembly,DEMO-CMP-021,Production,L-126,Production Station,28.54953,19.76229,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-022,SAM-05,Oil Producer,Under Workover,Wellhead Assembly,DEMO-CMP-022,Production,L-106,Production Station,28.77737,18.97561,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-023,JAL-05,Gas Producer,Producing,Wellhead Assembly,DEMO-CMP-023,Production,L-134,Production Station,29.09353,21.51691,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-024,FAR-05,Water Injector,Suspended,Wellhead Assembly,DEMO-CMP-024,Injection,L-114,Production Station,27.97324,19.11208,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-025,DAH-05,Gas Producer,Producing,Wellhead Assembly,DEMO-CMP-025,Production,L-141,Production Station,29.33012,17.85549,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-026,WAH-06,Water Injector,Shut-in,Wellhead Assembly,DEMO-CMP-026,Injection,L-103,Production Station,28.54702,19.71727,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-027,SAM-06,Oil Producer,Suspended,Wellhead Assembly,DEMO-CMP-027,Production,L-153,Production Station,28.86027,19.17878,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-028,JAL-06,Water Injector,Shut-in,Wellhead Assembly,DEMO-CMP-028,Injection,L-135,Production Station,29.10355,21.64236,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-029,FAR-06,Water Injector,Producing,Wellhead Assembly,DEMO-CMP-029,Injection,L-137,Production Station,27.85869,18.93198,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-030,DAH-06,Gas Producer,Suspended,Wellhead Assembly,DEMO-CMP-030,Production,L-142,Production Station,29.15183,18.01096,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-031,WAH-07,Water Injector,Under Workover,Wellhead Assembly,DEMO-CMP-031,Injection,L-102,Production Station,28.39256,19.83995,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+WH-032,SAM-07,Oil Producer,Producing,Wellhead Assembly,DEMO-CMP-032,Production,L-153,Production Station,28.81454,19.07595,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA

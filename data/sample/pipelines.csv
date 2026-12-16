@@ -1,0 +1,56 @@
+line_tag,from_equipment,to_equipment,fluid_service,nominal_diameter_in,pipe_material,design_pressure,operating_pressure,pressure_unit,design_temperature,operating_temperature,temperature_unit,length_km,corrosion_allowance_mm,pid_reference,line_list_reference,inspection_status,field,facility,area,data_label
+L-101,K-106,E-105,Injection Water,16.0,Stainless Steel,25.0,16.1,bar,100.0,48.3,degC,7.68,0.0,DEMO-WAH-PID-001,DEMO-WAH-LL-001,Inspected,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-102,K-101,E-105,Gas,12.0,Other / Unknown,16.0,12.8,bar,100.0,78.1,degC,7.66,,DEMO-WAH-PID-002,DEMO-WAH-LL-001,Due,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-103,K-106,SEP-105,Crude Oil,12.0,RTP,16.0,9.9,bar,65.0,43.7,degC,7.4,0.0,DEMO-WAH-PID-003,DEMO-WAH-LL-001,Due,Waha Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-104,M-105,K-101,Multiphase,2.0,RTP,16.0,8.5,bar,65.0,37.1,degC,15.63,0.0,DEMO-WAH-PID-004,DEMO-WAH-LL-001,Due,Waha Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-105,SEP-106,SEP-101,Multiphase,10.0,Carbon Steel,63.0,38.9,bar,100.0,75.2,degC,5.15,3.0,DEMO-SAM-PID-005,DEMO-SAM-LL-001,Not Required,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-106,M-101,VS-108,Crude Oil,10.0,Composite,-16.0,9.3,bar,80.0,34.2,degC,17.24,0.0,DEMO-SAM-PID-006,DEMO-SAM-LL-001,Inspected,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-107,M-101,E-107,Produced Water,6.0,Carbon Steel,40.0,21.8,bar,80.0,53.4,degC,10.24,3.0,DEMO-SAM-PID-007,DEMO-SAM-LL-001,Due,Samah Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-108,SEP-106,E-101,Injection Water,3.0,RTP,25.0,19.3,bar,65.0,30.3,degC,5.74,0.0,DEMO-SAM-PID-008,DEMO-SAM-LL-001,Inspected,Samah Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-109,E-109,G-103,Crude Oil,6.0,Composite,25.0,13.4,bar,80.0,56.7,degC,15.34,0.0,DEMO-JAL-PID-009,DEMO-JAL-LL-001,Inspected,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-110,P-104,K-108,Gas,3.0,Other / Unknown,10.0,6.8,bar,100.0,53.6,degC,15.32,,DEMO-JAL-PID-010,DEMO-JAL-LL-001,Not Required,Jalo Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-111,E-108,M-103,Produced Water,12.0,Carbon Steel,100.0,56.2,bar,100.0,60.9,degC,11.78,3.0,DEMO-JAL-PID-011,DEMO-JAL-LL-001,Not Required,Jalo Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-112,F-102,K-107,Gas,6.0,RTP,20.0,15.8,bar,65.0,28.3,degC,15.89,0.0,DEMO-JAL-PID-012,DEMO-JAL-LL-001,Due,Jalo Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-113,TK-103,K-104,Crude Oil,16.0,RTP,25.0,19.9,bar,65.0,30.7,degC,3.98,0.0,DEMO-FAR-PID-013,DEMO-FAR-LL-001,Overdue,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-114,VS-105,TK-104,Crude Oil,20.0,Composite,25.0,20.8,bar,80.0,34.7,degC,13.02,0.0,DEMO-FAR-PID-014,DEMO-FAR-LL-001,Not Required,Faregh Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-115,TK-104,TK-102,Multiphase,16.0,Other / Unknown,10.0,7.8,bar,120.0,52.5,degC,4.14,,DEMO-FAR-PID-015,DEMO-FAR-LL-001,Due,Faregh Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-116,TK-102,VS-103,Injection Water,10.0,Composite,25.0,15.6,bar,80.0,46.5,degC,5.66,0.0,DEMO-FAR-PID-016,DEMO-FAR-LL-001,Due,Faregh Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-117,E-103,P-103,Injection Water,4.0,Carbon Steel,40.0,22.7,bar,100.0,69.5,degC,5.12,3.0,DEMO-DAH-PID-017,DEMO-DAH-LL-001,Overdue,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-118,VS-104,SEP-104,Produced Water,8.0,Carbon Steel,40.0,20.2,bar,100.0,61.4,degC,5.08,3.0,DEMO-DAH-PID-018,DEMO-DAH-LL-001,Inspected,Dahra Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-119,SEP-104,P-103,Multiphase,3.0,Other / Unknown,16.0,12.9,bar,120.0,75.6,degC,8.56,,DEMO-DAH-PID-019,DEMO-DAH-LL-001,Not Required,Dahra Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-120,VS-106,SEP-109,Multiphase,3.0,Composite,16.0,12.6,bar,80.0,44.8,degC,1.52,0.0,DEMO-DAH-PID-020,DEMO-DAH-LL-001,Inspected,Dahra Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-121,M-104,K-105,Produced Water,3.0,Stainless Steel,40.0,27.8,bar,120.0,68.0,degC,10.81,0.0,DEMO-ESD-PID-021,DEMO-ESD-LL-001,Due,Es Sider Terminal,Export Terminal,Export,FICTIONAL SAMPLE DATA
+L-122,G-105,TK-101,Injection Water,12.0,Other / Unknown,16.0,9.7,bar,100.0,64.8,degC,11.05,,DEMO-ESD-PID-022,DEMO-ESD-LL-001,Inspected,Es Sider Terminal,Export Terminal,Metering,FICTIONAL SAMPLE DATA
+L-123,P-101,G-105,Produced Water,4.0,Stainless Steel,40.0,27.7,bar,100.0,46.3,degC,7.47,0.0,DEMO-ESD-PID-023,DEMO-ESD-LL-001,Not Required,Es Sider Terminal,Tank Farm,Storage,FICTIONAL SAMPLE DATA
+L-124,M-104,TK-105,Gas,16.0,Composite,16.0,8.4,bar,80.0,39.5,degC,4.91,0.0,DEMO-ESD-PID-024,DEMO-ESD-LL-001,Due,Es Sider Terminal,Tank Farm,Pumping,FICTIONAL SAMPLE DATA
+L-125,G-102,G-106,Produced Water,8.0,RTP,16.0,12.6,bar,65.0,27.9,degC,3.15,0.0,DEMO-WAH-PID-001,DEMO-WAH-LL-001,Overdue,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-126,G-101,SEP-105,Gas,12.0,Other / Unknown,16.0,13.3,bar,100.0,60.0,degC,8.99,,DEMO-WAH-PID-002,DEMO-WAH-LL-001,Inspected,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-127,TK-107,E-105,Injection Water,8.0,Other / Unknown,10.0,5.1,bar,100.0,49.2,degC,12.2,,DEMO-WAH-PID-003,DEMO-WAH-LL-001,Inspected,Waha Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-128,SEP-105,M-105,Multiphase,8.0,Composite,16.0,9.0,bar,80.0,50.7,degC,11.5,0.0,DEMO-WAH-PID-004,DEMO-WAH-LL-001,Not Required,Waha Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-129,P-102,SEP-106,Gas,3.0,Carbon Steel,100.0,80.0,bar,100.0,53.2,degC,12.55,3.0,DEMO-SAM-PID-005,DEMO-SAM-LL-001,Overdue,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-130,SEP-107,K-102,Gas,8.0,RTP,25.0,15.3,bar,65.0,51.2,degC,7.39,0.0,DEMO-SAM-PID-006,DEMO-SAM-LL-001,Inspected,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-131,M-101,SEP-101,Injection Water,10.0,Other / Unknown,16.0,11.5,bar,100.0,59.9,degC,8.07,,DEMO-SAM-PID-007,DEMO-SAM-LL-001,Inspected,Samah Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-132,E-101,G-104,Multiphase,16.0,Stainless Steel,63.0,34.2,bar,120.0,94.7,degC,11.04,0.0,DEMO-SAM-PID-008,DEMO-SAM-LL-001,Due,Samah Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-133,SEP-102,P-104,Multiphase,3.0,Stainless Steel,63.0,36.5,bar,120.0,88.4,degC,2.22,0.0,DEMO-JAL-PID-009,DEMO-JAL-LL-001,Inspected,Jalo Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-134,K-107,P-104,Gas,12.0,Stainless Steel,100.0,79.2,bar,120.0,95.1,degC,4.54,0.0,DEMO-JAL-PID-010,DEMO-JAL-LL-001,Due,Jalo Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-135,P-104,E-102,Crude Oil,8.0,RTP,16.0,12.3,bar,65.0,48.2,degC,6.25,0.0,DEMO-JAL-PID-011,DEMO-JAL-LL-001,Overdue,Jalo Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-136,K-107,F-102,Injection Water,16.0,Carbon Steel,63.0,50.6,bar,120.0,69.4,degC,8.82,3.0,DEMO-JAL-PID-012,DEMO-JAL-LL-001,Overdue,Jalo Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-137,TK-102,TK-103,Produced Water,6.0,Other / Unknown,16.0,11.2,bar,100.0,49.3,degC,14.0,,DEMO-FAR-PID-013,DEMO-FAR-LL-001,Inspected,Faregh Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-138,TK-103,VS-103,Produced Water,16.0,Composite,25.0,20.9,bar,80.0,36.0,degC,17.38,0.0,DEMO-FAR-PID-014,DEMO-FAR-LL-001,Overdue,Faregh Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-139,TK-104,K-103,Produced Water,12.0,Carbon Steel,100.0,80.5,bar,80.0,63.0,degC,1.53,3.0,DEMO-FAR-PID-015,DEMO-FAR-LL-001,Overdue,Faregh Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-140,VS-102,TK-103,Gas,20.0,Composite,25.0,15.8,bar,80.0,42.1,degC,12.99,0.0,DEMO-FAR-PID-016,DEMO-FAR-LL-001,Not Required,Faregh Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-141,E-103,E-106,Gas,6.0,Other / Unknown,-10.0,7.6,bar,120.0,68.8,degC,1.95,,DEMO-DAH-PID-017,DEMO-DAH-LL-001,Inspected,Dahra Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-142,VS-106,SEP-103,Crude Oil,10.0,RTP,16.0,12.5,bar,65.0,33.6,degC,6.87,0.0,DEMO-DAH-PID-018,DEMO-DAH-LL-001,Due,Dahra Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-143,SEP-104,E-103,Produced Water,3.0,Stainless Steel,100.0,71.3,bar,120.0,66.4,degC,12.36,0.0,DEMO-DAH-PID-019,DEMO-DAH-LL-001,Not Required,Dahra Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-144,E-106,P-103,Gas,16.0,Other / Unknown,10.0,5.9,bar,80.0,32.3,degC,14.52,,DEMO-DAH-PID-020,DEMO-DAH-LL-001,Overdue,Dahra Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-145,G-105,TK-101,Injection Water,8.0,Other / Unknown,10.0,7.2,bar,80.0,45.6,degC,4.65,,DEMO-ESD-PID-021,DEMO-ESD-LL-001,Overdue,Es Sider Terminal,Export Terminal,Export,FICTIONAL SAMPLE DATA
+L-146,P-101,G-105,Multiphase,10.0,Stainless Steel,100.0,70.1,bar,100.0,79.7,degC,5.46,0.0,DEMO-ESD-PID-022,DEMO-ESD-LL-001,Not Required,Es Sider Terminal,Export Terminal,Metering,FICTIONAL SAMPLE DATA
+L-147,K-105,M-104,Multiphase,8.0,Composite,16.0,12.3,bar,80.0,39.4,degC,14.47,0.0,DEMO-ESD-PID-023,DEMO-ESD-LL-001,Due,Es Sider Terminal,Tank Farm,Storage,FICTIONAL SAMPLE DATA
+L-148,TK-101,TK-105,Crude Oil,2.0,Stainless Steel,63.0,38.3,bar,120.0,69.2,degC,10.52,0.0,DEMO-ESD-PID-024,DEMO-ESD-LL-001,Due,Es Sider Terminal,Tank Farm,Pumping,FICTIONAL SAMPLE DATA
+L-149,TK-107,K-106,Produced Water,6.0,Carbon Steel,63.0,34.4,bar,100.0,61.6,degC,17.49,3.0,DEMO-WAH-PID-001,DEMO-WAH-LL-001,Overdue,Waha Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-150,F-101,E-105,Crude Oil,16.0,Stainless Steel,63.0,52.7,bar,100.0,45.6,degC,17.4,0.0,DEMO-WAH-PID-002,DEMO-WAH-LL-001,Not Required,Waha Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-151,K-106,K-101,Gas,20.0,Other / Unknown,16.0,8.7,bar,80.0,43.8,degC,13.53,,DEMO-WAH-PID-003,DEMO-WAH-LL-001,Overdue,Waha Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
+L-152,E-105,G-101,Produced Water,16.0,Other / Unknown,16.0,8.1,bar,120.0,90.4,degC,10.19,,DEMO-WAH-PID-004,DEMO-WAH-LL-001,Due,Waha Field,Gathering Station,Separation,FICTIONAL SAMPLE DATA
+L-153,G-104,K-109,Multiphase,3.0,Carbon Steel,100.0,54.9,bar,120.0,93.4,degC,5.62,3.0,DEMO-SAM-PID-005,DEMO-SAM-LL-001,Not Required,Samah Field,Production Station,Production,FICTIONAL SAMPLE DATA
+L-154,VS-108,E-101,Multiphase,16.0,Carbon Steel,25.0,15.7,bar,80.0,62.4,degC,12.6,3.0,DEMO-SAM-PID-006,DEMO-SAM-LL-001,Not Required,Samah Field,Production Station,Utilities,FICTIONAL SAMPLE DATA
+L-155,K-109,K-102,Multiphase,12.0,Other / Unknown,10.0,8.3,bar,100.0,51.2,degC,12.49,,DEMO-SAM-PID-007,DEMO-SAM-LL-001,Due,Samah Field,Gathering Station,Gathering,FICTIONAL SAMPLE DATA
