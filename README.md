@@ -216,7 +216,7 @@ Each states its title, generation time, dataset/batch, the filters applied, the 
 python -m pytest -q                                   # SQLite
 TWINREADY_TEST_DATABASE_URL=postgresql+psycopg2://user:pw@localhost/db python -m pytest -q     # PostgreSQL
 ```
-**268 tests** (267 run on SQLite, 1 more runs only against PostgreSQL), passing on Python 3.11 and 3.12, on the newest and on the minimum library versions (Streamlit 1.50, pandas 2.2.2, NumPy 2.0, SQLAlchemy 2.0, Plotly 5.20), and on PostgreSQL 16. `tools/browser_walkthrough.py` drives the running app in a real browser (all 15 pages and three workflows).
+**268 automated tests** 267 executed against SQLite, plus one PostgreSQL-specific test. passing on Python 3.11 and 3.12, on the newest and on the minimum library versions (Streamlit 1.50, pandas 2.2.2, NumPy 2.0, SQLAlchemy 2.0, Plotly 5.20), and on PostgreSQL 16. `tools/browser_walkthrough.py` drives the running app in a real browser (all 15 pages and three workflows).
 
 **Size:** about **11,000 lines of Python** (about 9,100 lines of code, not counting blank lines and comments): application about 6,600 (pages 1,320 - domain modules 3,180 - services 1,190 - database 690 - entry points 210), tests about 2,450, tools about 90; plus 11 Markdown documents (about 820 lines).
 ```
